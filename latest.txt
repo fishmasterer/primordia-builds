@@ -1,0 +1,2 @@
+primordia-0.11.12.jar
+Companions now rejoin you after you die.
