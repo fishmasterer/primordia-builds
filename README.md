@@ -1,7 +1,11 @@
 # Primordia playtest builds
 
-Playtest builds of the Primordia mod (Minecraft 1.21.1, NeoForge).
-The source code is private; this repo only holds the jars, one per release.
+Playtest builds of the Primordia mod (Minecraft 1.21.1, NeoForge). The source code is private; this repo only holds the jars.
 
-Testers: double-click **Play Primordia.command** (see the latest release). It downloads the
-newest build every time you launch, so you never need to update anything by hand.
+## How to play (Mac)
+
+1. Install Prism Launcher from https://prismlauncher.org, open it and sign in with your Minecraft account.
+2. Download **[Play-Primordia.zip](https://github.com/fishmasterer/primordia-builds/raw/main/Play-Primordia.zip)** and double-click it to unzip.
+3. Right-click **Play Primordia** and choose **Open** (only needed the first time, because macOS doesn't know the file yet). After that, just double-click it.
+
+It sets up a "Primordia" instance in Prism by itself, and downloads the newest build every time you launch, so you never update anything by hand. The first start takes a few minutes while Minecraft downloads.
