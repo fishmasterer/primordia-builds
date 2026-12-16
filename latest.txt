@@ -1,2 +1,2 @@
-primordia-0.20.0.jar
-0.20.0: vehicles (Vehicle Workshop, carts), journal How-to lessons, Parts and Pack pages, guided Tribe start, tribe fixes, streets on rough ground
+primordia-0.21.0.jar
+0.21.0: siege with rams and catapults, combat step 2 part attacks, rival camp and hut art, vehicle textures, citizen training, UI themes
