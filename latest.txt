@@ -1,2 +1,2 @@
-primordia-0.17.4.jar
-0.17.4: Town HUD shows your town's stockpile and next town goal
+primordia-0.17.5.jar
+0.17.5: town level and bell, city plan with blueprint cards and a see-through build ghost, hut ghost for stakes, fairer Town Chest
