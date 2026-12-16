@@ -1,2 +1,2 @@
-primordia-0.15.3.jar
-0.15.3: easier befriending: copy 3 displays, offer its favourite food any time, or crouch calmly near it
+primordia-0.15.4.jar
+0.15.4: the Nest and other Primordia recipes now show in the recipe book
