@@ -1,2 +1,2 @@
-primordia-0.16.6.jar
-0.16.6: Creatures now spit, roar, lunge, dash, glide off ledges and stalk you, using their parts like you do.
+primordia-0.16.7.jar
+0.16.7: tribe members no longer get stuck in holes
