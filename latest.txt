@@ -1,2 +1,2 @@
-primordia-0.17.5.jar
-0.17.5: town level and bell, city plan with blueprint cards and a see-through build ghost, hut ghost for stakes, fairer Town Chest
+primordia-0.18.0.jar
+0.18.0: no more suffocating, journal You and Nests pages, DNA rework, Nest residents, two-legged creatures, more creature variety and apex calming, rival feuds and alliances, tribe strength and scout reports, subtler scents, town buildings, Claim Posts, rival cities groundwork
