@@ -1,2 +1,5 @@
-primordia-0.16.1.jar
-0.16.1: tribe members celebrate, eat together and show work poses
+primordia-0.16.2.jar
+0.16.2: refunds when removing parts, part stats rebalanced, size no longer gives free stats, more meat growth in the tide pool
+Tribe fixes: whistle/shift-click only affect the clicked creature, blueprint preview, builders reach upper layers, babies born small, apex bar clears
+Rival tribes show direction and distance and the chief gets a compass to each; new nests come with their herd; menus dim instead of black
+Multiplayer protections for nests, eggs and packs; /primordia skip tribe for testing
