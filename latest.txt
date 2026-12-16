@@ -1,2 +1,2 @@
-primordia-0.15.1.jar
-0.15.1: new Spore-style HUD with round pack portraits, a long DNA bar and a simple goal line
+primordia-0.15.2.jar
+0.15.2: players who haven't hatched no longer earn DNA
