@@ -1,2 +1,2 @@
-primordia-0.13.0.jar
-0.13.0: Begin in the Sea (Tide Pool stage: Drift Food, micro-swimmers, Swim Editor, crawl ashore); creature journal screen
+primordia-0.14.0.jar
+0.14.0: Daily Instincts (3 tasks a day), bolder predators and better DNA at night, perks for bonding with 3/6/10 species
