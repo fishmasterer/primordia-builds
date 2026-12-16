@@ -1,2 +1,2 @@
-primordia-0.16.5.jar
-0.16.5: Spawnlings play better together (shared pools, touch revive, fairer caps and predators)
+primordia-0.16.6.jar
+0.16.6: Creatures now spit, roar, lunge, dash, glide off ledges and stalk you, using their parts like you do.
