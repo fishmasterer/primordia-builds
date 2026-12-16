@@ -1,2 +1,2 @@
-primordia-0.17.2.jar
-0.17.2: custom Town Hall model, the tribe gathers at the campfire at dusk, stage transition moments, Lineage marks, Tribe DNA upgrades
+primordia-0.17.3.jar
+0.17.3: easier start (Nest from 2 sticks + 2 seeds), Goal Scent compass points to your next goal, herbivores can graze with wild herds, Civilization Town Chest
