@@ -1,2 +1,2 @@
-primordia-0.11.12.jar
-Companions now rejoin you after you die.
+primordia-0.12.1.jar
+0.12.1: tide pool stage groundwork (Spawnling body); creature-stage goals tracker, level perks, evolve nudge, Allied/Dominated species; companions rejoin you after death
