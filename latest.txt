@@ -1,2 +1,2 @@
-primordia-0.17.0.jar
-0.17.0: found a town (Tribe to Civilization), hut styles and build preview, growth steps from level 4 to 5, tribe tools named and held upright
+primordia-0.17.1.jar
+0.17.1: found a town (Tribe to Civilization), hut styles and build preview, growth steps from level 4 to 5, tribe tools named and held upright, tidier Town Hall screen
