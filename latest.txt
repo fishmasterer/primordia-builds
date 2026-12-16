@@ -1,2 +1,2 @@
-primordia-0.14.1.jar
-0.14.1: tide pool fixes: no junk species from tiny fish, Spawnlings can't farm land creatures, no DNA when full grown, meat rebalanced, sea mobs can't one-shot you
+primordia-0.14.2.jar
+0.14.2: clearer goals/instincts tracker, full list in the journal's Goals tab, downed allies wait while you're offline
