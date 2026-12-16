@@ -1,2 +1,2 @@
-primordia-0.15.6.jar
-0.15.6: sleep in your Nest at night, and creatures can't attack you while you edit your body
+primordia-0.16.0.jar
+0.16.0: the tribe stage begins (Totem, kin, roles, huts, rival tribes), sea life for Spawnlings, eggs in wild nests, climate coats, and livelier creature sounds and animation
