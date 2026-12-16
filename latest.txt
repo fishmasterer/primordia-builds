@@ -1,2 +1,2 @@
-primordia-0.14.0.jar
-0.14.0: Daily Instincts (3 tasks a day), bolder predators and better DNA at night, perks for bonding with 3/6/10 species
+primordia-0.14.1.jar
+0.14.1: tide pool fixes: no junk species from tiny fish, Spawnlings can't farm land creatures, no DNA when full grown, meat rebalanced, sea mobs can't one-shot you
