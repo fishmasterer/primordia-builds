@@ -1,2 +1,2 @@
-primordia-0.18.1.jar
-0.18.1: Allies no longer suffocate after teleporting (includes the 0.18.0 town level)
+primordia-0.17.6.jar
+0.17.6: allies no longer suffocate after teleporting to you
