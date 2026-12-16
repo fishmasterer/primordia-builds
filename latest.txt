@@ -1,2 +1,2 @@
-primordia-0.17.3.jar
-0.17.3: easier start (Nest from 2 sticks + 2 seeds), Goal Scent compass points to your next goal, herbivores can graze with wild herds, Civilization Town Chest
+primordia-0.17.4.jar
+0.17.4: Town HUD shows your town's stockpile and next town goal
