@@ -1,2 +1,2 @@
-primordia-0.15.4.jar
-0.15.4: the Nest and other Primordia recipes now show in the recipe book
+primordia-0.15.5.jar
+0.15.5: drowned and other hostiles no longer attack Spawnlings in the water
