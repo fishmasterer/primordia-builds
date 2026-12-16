@@ -1,2 +1,2 @@
-primordia-0.17.1.jar
-0.17.1: found a town (Tribe to Civilization), hut styles and build preview, growth steps from level 4 to 5, tribe tools named and held upright, tidier Town Hall screen
+primordia-0.17.2.jar
+0.17.2: custom Town Hall model, the tribe gathers at the campfire at dusk, stage transition moments, Lineage marks, Tribe DNA upgrades
