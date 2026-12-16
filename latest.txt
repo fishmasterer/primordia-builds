@@ -1,2 +1,2 @@
-primordia-0.17.5.jar
-0.17.5: town level and bell, city plan with blueprint cards and a see-through build ghost, hut ghost for stakes, fairer Town Chest
+primordia-0.17.6.jar
+0.17.6: allies no longer suffocate after teleporting to you
