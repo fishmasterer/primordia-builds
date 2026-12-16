@@ -1,2 +1,2 @@
-primordia-0.16.3.jar
-0.16.3: feeding builds bond for 2 meals a day; tribes get starting tools, hut designs and rival camps
+primordia-0.16.4.jar
+0.16.4: trade route works (Traders + hand-carried asks), rival Totem/camps guarded, Rally follows you anywhere, pick members to follow with the Bone Whistle, hut fire/repair, Nest drops, Peaceful respected
