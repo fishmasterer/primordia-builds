@@ -1,2 +1,2 @@
-primordia-0.14.2.jar
-0.14.2: clearer goals/instincts tracker, full list in the journal's Goals tab, downed allies wait while you're offline
+primordia-0.15.0.jar
+0.15.0: companion bonds, stealth, spit, wild body plans and eyes, player designs in the wild, herd nests, new Nest and item art, giants and apexes, breeding, Controlify support, New Generation, creature voices, and a Spore-style next-goal card on the HUD
