@@ -1,2 +1,2 @@
-primordia-0.17.4.jar
-0.17.4: Town HUD shows your town's stockpile and next town goal
+primordia-0.18.1.jar
+0.18.1: Allies no longer suffocate after teleporting (includes the 0.18.0 town level)
