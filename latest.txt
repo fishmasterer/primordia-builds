@@ -1,2 +1,2 @@
-primordia-0.16.0.jar
-0.16.0: the tribe stage begins (Totem, kin, roles, huts, rival tribes), sea life for Spawnlings, eggs in wild nests, climate coats, and livelier creature sounds and animation
+primordia-0.16.1.jar
+0.16.1: tribe members celebrate, eat together and show work poses
