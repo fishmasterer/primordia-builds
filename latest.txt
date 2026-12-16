@@ -1,2 +1,2 @@
-primordia-0.18.0.jar
-0.18.0: no more suffocating, journal You and Nests pages, DNA rework, Nest residents, two-legged creatures, more creature variety and apex calming, rival feuds and alliances, tribe strength and scout reports, subtler scents, town buildings, Claim Posts, rival cities groundwork
+primordia-0.19.0.jar
+0.19.0: /primordia skip <tide_pool|creature|tribe|civilization>, species catalogue, combat step 1, creature part redesign, Influence route, guard posts and town defence
