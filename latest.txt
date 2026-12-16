@@ -1,2 +1,2 @@
-primordia-0.15.5.jar
-0.15.5: drowned and other hostiles no longer attack Spawnlings in the water
+primordia-0.15.6.jar
+0.15.6: sleep in your Nest at night, and creatures can't attack you while you edit your body
