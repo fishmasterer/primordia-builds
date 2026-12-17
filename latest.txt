@@ -1,2 +1,2 @@
-primordia-0.23.0.jar
-0.23.0: combat bond and heavy move, Nether species/apex/parts/camps, onboarding hints, remains loot, Primordia's own art for blocks and items, creature voices, companion recall, siege relief
+primordia-0.24.0.jar
+0.24.0: towns on the new 81x81 plan with walls, gates, timber houses and crop fields; trade routes, Games teams, free cities, tribe rivalry; wild swimmers and gliders; Keepsakes and the Trophy Rack. Fixes: Den builders always finish and no free blocks, kin hatched after evolving wear your current body, gliding under overhangs.
