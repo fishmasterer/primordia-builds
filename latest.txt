@@ -1,2 +1,2 @@
-primordia-0.24.3.jar
-0.24.3 playtest fixes: downed markers and forgiving downing, alpha stealth, Nest respawn, Defend brings far kin home, Keepsakes stack to 16 with a tooltip saying what each is for, more variety in wild herds near base, Town Hall Citizens button label fixed.
+primordia-0.24.4.jar
+0.24.4 playtest fixes: Tribe goal bar with rival lines and hut payoffs, rival tribe members can't be befriended one by one and gifts are capped, kin no longer attack newly befriended allies, Town Hall buttons no longer overlap, rival cities now get built in hills and forests, Atlas labels don't overlap.
