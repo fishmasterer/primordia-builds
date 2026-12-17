@@ -1,2 +1,2 @@
-primordia-0.24.1.jar
-0.24.1 playtest fixes: take a meal from the Totem (sneak-use, empty hand), guards fight rival raiders, idle hunters gather, rallied kin keep following after a fight, bodies crumble once picked clean and Remains lag less, kin hatch hatchling-sized, Nether parts take the creature's colours, part balance, the Evolve hint clears after evolving, Keepsake loot balance, town looks, Games race and display rounds, spine fix.
+primordia-0.24.2.jar
+0.24.2 playtest fixes: wild herds never copy a nearby player's species; befriending by food has a 5-second meal cooldown with bonuses for favourite and filling food, so spamming food does nothing.
