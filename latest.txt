@@ -1,2 +1,2 @@
-primordia-0.24.5.jar
-0.24.5: rival cities now get built (wild herd nests no longer count as someone's build, which was refusing almost every site). Rival city creatures can't be befriended one at a time. New debug tools for playtesting.
+primordia-0.24.6.jar
+0.24.6: new title screen, with the Star Core logo over a panning stage scene.
