@@ -1,2 +1,2 @@
-primordia-0.24.2.jar
-0.24.2 playtest fixes: wild herds never copy a nearby player's species; befriending by food has a 5-second meal cooldown with bonuses for favourite and filling food, so spamming food does nothing.
+primordia-0.24.3.jar
+0.24.3 playtest fixes: downed markers and forgiving downing, alpha stealth, Nest respawn, Defend brings far kin home, Keepsakes stack to 16 with a tooltip saying what each is for, more variety in wild herds near base, Town Hall Citizens button label fixed.
