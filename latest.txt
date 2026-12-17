@@ -1,2 +1,2 @@
-primordia-0.22.0.jar
-0.22.0: rival cities raid, trade, hold festivals and absorb neighbours; town raids; Force 2; stagger bar; part tiers I-III with art; richer creature skins; vehicle models, mounts and trims
+primordia-0.23.0.jar
+0.23.0: combat bond and heavy move, Nether species/apex/parts/camps, onboarding hints, remains loot, Primordia's own art for blocks and items, creature voices, companion recall, siege relief
