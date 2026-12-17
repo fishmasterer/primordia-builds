@@ -1,2 +1,2 @@
-primordia-0.24.0.jar
-0.24.0: towns on the new 81x81 plan with walls, gates, timber houses and crop fields; trade routes, Games teams, free cities, tribe rivalry; wild swimmers and gliders; Keepsakes and the Trophy Rack. Fixes: Den builders always finish and no free blocks, kin hatched after evolving wear your current body, gliding under overhangs.
+primordia-0.24.1.jar
+0.24.1 playtest fixes: take a meal from the Totem (sneak-use, empty hand), guards fight rival raiders, idle hunters gather, rallied kin keep following after a fight, bodies crumble once picked clean and Remains lag less, kin hatch hatchling-sized, Nether parts take the creature's colours, part balance, the Evolve hint clears after evolving, Keepsake loot balance, town looks, Games race and display rounds, spine fix.
