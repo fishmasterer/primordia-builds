@@ -1,2 +1,2 @@
-primordia-0.24.8.jar
-0.24.8: Tribe rival routes you play instead of wait for, and your body keeps evolving in the Tribe and Civilization stages.
+primordia-0.24.9.jar
+0.24.9: rival townsfolk have homes and a daily routine, house doors no longer blocked; new species and colour morphs; polish (smoother HUD, toasts, stuck creatures recover).
