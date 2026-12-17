@@ -1,2 +1,2 @@
-primordia-0.24.6.jar
-0.24.6: new title screen, with the Star Core logo over a panning stage scene.
+primordia-0.24.7.jar
+0.24.7: rival cities on hilly ground are built at once, shop fronts fixed, crops no longer get trampled.
