@@ -1,2 +1,2 @@
-primordia-0.25.9.jar
-0.25.9: Fixes the crash when a town Miner finishes a trip (and the same for builders fetching stone or logs). Your 0.25.8 world keeps working.
+primordia-0.25.10.jar
+0.25.10: Fixes from the tribe playtest. Members list pages past 12, companions and Nest call-outs join the tribe, the Town Chest takes food before a town and updates live, field notes flip, News titles fit, new name plates, trader hand-ins, guards clear monsters, Totem heads, miner and crier icons. Your 0.25.9 world keeps working.
