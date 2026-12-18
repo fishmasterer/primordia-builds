@@ -1,2 +1,2 @@
-primordia-0.25.12.jar
-0.25.12: Ships fly again. The ship never left the pad because your game was not told the ship was yours; now it is. Creatures that live among buildings fit through doors. Your 0.25.11 world keeps working.
+primordia-0.25.13.jar
+Ship Editor rebuilt like the creature editor: part list with pictures, drag parts onto the ship to snap them on, paint for plates and trim
