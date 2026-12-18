@@ -1,2 +1,2 @@
-primordia-0.25.8.jar
-0.25.8: Space threats (Corsairs, Pulse Cannon, Ward Shield, Survey Scanner, derelicts, meteor showers, ion storms, Folds), /primordia space debug commands, planet terrain, tribal stage music and raids, tame animals, outfits. Use a fresh world.
+primordia-0.25.9.jar
+0.25.9: Fixes the crash when a town Miner finishes a trip (and the same for builders fetching stone or logs). Your 0.25.8 world keeps working.
