@@ -1,2 +1,2 @@
-primordia-0.25.3.jar
-0.25.3: Ship Editor at your Launch Pad (hull, drive, tank, bay, tools), outposts on planets built with Town Blueprints, life on Hush (Survey Lens, alien species, the Stillwarden and its Waymark, journal Planets tab), the finished job system, journal guidance, and editor reactions, snapping and share codes.
+primordia-0.25.4.jar
+0.25.4: everything in 0.25.3 (Space stage: Ship Editor, outposts, life on Hush; job system; journal guidance; editor reactions), plus the wild food chain (predators stalk herds, herds raise the alarm and run together) and journal notes, pins, a Records page and Chronicle entries for deaths.
