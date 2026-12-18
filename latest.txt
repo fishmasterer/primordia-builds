@@ -1,2 +1,2 @@
-primordia-0.25.4.jar
-0.25.4: everything in 0.25.3 (Space stage: Ship Editor, outposts, life on Hush; job system; journal guidance; editor reactions), plus the wild food chain (predators stalk herds, herds raise the alarm and run together) and journal notes, pins, a Records page and Chronicle entries for deaths.
+primordia-0.25.5.jar
+0.25.5: everything in 0.25.4, plus alien life on Selke, Scald and Brumal (Abyssal, Scoria and Mammoth parts that cover each planet's hazard, apexes and Waymarks), editor spine tools, saved designs and test pen moves, and wild creatures that warn you off or get curious about how you approach.
