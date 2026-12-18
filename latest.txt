@@ -1,2 +1,2 @@
-primordia-0.25.7.jar
-0.25.7: everything in 0.25.6, plus teams with names, a leader, a team menu on K and markers for your teammates; editor fixes (working paint buttons, true part pictures, locked parts last, room for big GUI scales); toasts that fit their words and stay long enough to read; and a creature info card styled by whose creature it is.
+primordia-0.25.8.jar
+0.25.8: Space threats (Corsairs, Pulse Cannon, Ward Shield, Survey Scanner, derelicts, meteor showers, ion storms, Folds), /primordia space debug commands, planet terrain, tribal stage music and raids, tame animals, outfits. Use a fresh world.
