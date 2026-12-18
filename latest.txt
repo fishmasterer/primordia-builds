@@ -1,2 +1,2 @@
-primordia-0.24.10.jar
-0.24.10: every menu restyled to match the title screen (settings, world list, pause menu and more).
+primordia-0.24.11.jar
+0.24.11: rival cities are built before you arrive, cities already in your world rebuild to the new design (with the shop fix), and city ground slopes into the land instead of a cliff. Also: tribe creatures stay tame through a save, the duplicate Select World title is gone, and a round of polish.
