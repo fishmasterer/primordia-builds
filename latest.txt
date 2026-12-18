@@ -1,2 +1,2 @@
-primordia-0.25.2.jar
-0.25.2: the Space stage. Take the Star Core, craft a Launch Pad, build a Dart and fly. Climb above the clouds for the star chart: Hush, Selke and the End, then Scald and Brumal once two landings tune your drive. Hazards fill a meter unless your body covers them; your ship and Landing Beacons shelter you; going home is always free.
+primordia-0.25.3.jar
+0.25.3: Ship Editor at your Launch Pad (hull, drive, tank, bay, tools), outposts on planets built with Town Blueprints, life on Hush (Survey Lens, alien species, the Stillwarden and its Waymark, journal Planets tab), the finished job system, journal guidance, and editor reactions, snapping and share codes.
