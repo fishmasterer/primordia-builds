@@ -1,2 +1,2 @@
-primordia-0.25.11.jar
-0.25.11: More playtest fixes. Builders keep their pace on tall buildings and the Watchtower, the Town Chest is a proper strongbox, the chest page and Town Hall stats fit, and the whistle order wheel is a ring of icons whose labels no longer overlap. Kin now have names, a talent and get better at the job they practise. Wellsprings arrive in the Civilization stage. Your 0.25.10 world keeps working.
+primordia-0.25.12.jar
+0.25.12: Ships fly again. The ship never left the pad because your game was not told the ship was yours; now it is. Creatures that live among buildings fit through doors. Your 0.25.11 world keeps working.
