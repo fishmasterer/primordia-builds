@@ -1,2 +1,2 @@
-primordia-0.25.5.jar
-0.25.5: everything in 0.25.4, plus alien life on Selke, Scald and Brumal (Abyssal, Scoria and Mammoth parts that cover each planet's hazard, apexes and Waymarks), editor spine tools, saved designs and test pen moves, and wild creatures that warn you off or get curious about how you approach.
+primordia-0.25.6.jar
+0.25.6: everything in 0.25.5, plus downed players who are really down (no tools, a clock that ticks each second), the last teammate going down beside you instead of dying, no more tame giants, one sleeper per Nest, armour that fits your body, and parts learned from vanilla mobs.
