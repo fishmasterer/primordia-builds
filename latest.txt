@@ -1,2 +1,2 @@
-primordia-0.25.10.jar
-0.25.10: Fixes from the tribe playtest. Members list pages past 12, companions and Nest call-outs join the tribe, the Town Chest takes food before a town and updates live, field notes flip, News titles fit, new name plates, trader hand-ins, guards clear monsters, Totem heads, miner and crier icons. Your 0.25.9 world keeps working.
+primordia-0.25.11.jar
+0.25.11: More playtest fixes. Builders keep their pace on tall buildings and the Watchtower, the Town Chest is a proper strongbox, the chest page and Town Hall stats fit, and the whistle order wheel is a ring of icons whose labels no longer overlap. Kin now have names, a talent and get better at the job they practise. Wellsprings arrive in the Civilization stage. Your 0.25.10 world keeps working.
