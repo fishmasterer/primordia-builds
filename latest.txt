@@ -1,2 +1,2 @@
-primordia-0.24.11.jar
-0.24.11: rival cities are built before you arrive, cities already in your world rebuild to the new design (with the shop fix), and city ground slopes into the land instead of a cliff. Also: tribe creatures stay tame through a save, the duplicate Select World title is gone, and a round of polish.
+primordia-0.25.2.jar
+0.25.2: the Space stage. Take the Star Core, craft a Launch Pad, build a Dart and fly. Climb above the clouds for the star chart: Hush, Selke and the End, then Scald and Brumal once two landings tune your drive. Hazards fill a meter unless your body covers them; your ship and Landing Beacons shelter you; going home is always free.
