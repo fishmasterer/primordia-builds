@@ -1,2 +1,2 @@
-primordia-0.25.14.jar
-Fix: crash when a guard loses its post while on duty. Also includes planet terrain regions for Hush and Scald
+primordia-0.25.15.jar
+Controller play (action wheel, stick-pointed wheels), Civilization playtest fixes, more planet regions, change a won city's ways
