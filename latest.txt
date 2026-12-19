@@ -1,2 +1,2 @@
-primordia-0.25.13.jar
-Ship Editor rebuilt like the creature editor: part list with pictures, drag parts onto the ship to snap them on, paint for plates and trim
+primordia-0.25.14.jar
+Fix: crash when a guard loses its post while on duty. Also includes planet terrain regions for Hush and Scald
