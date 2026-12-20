@@ -1,2 +1,2 @@
-primordia-0.26.0.jar
-New Nest screen (the Nest as a picture with residents) and Creatures tab, Nests 32 blocks apart and 1 plus 1 per evolution level, Totem goes on your Nest, Town Hall beside the Totem
+primordia-0.26.1.jar
+Fix: the Nest and Creatures tabs were dimmed over the whole menu
