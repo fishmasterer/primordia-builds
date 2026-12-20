@@ -1,2 +1,2 @@
-primordia-0.26.5.jar
-The Nest grows into the Totem (one pole) with a Nest tab on the Totem, sleeping nests round the Totem for you and your tribe, and respawn beside the pole.
+primordia-0.26.6.jar
+A Nest or Totem placement that is refused no longer makes the item in your hand look empty.
