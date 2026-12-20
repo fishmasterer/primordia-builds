@@ -1,2 +1,2 @@
-primordia-0.26.4.jar
-Creatures screen: kin fill their own slots at the camp, storage has five pages (300), stats on hover in the tribe stage, and drag and drop between Pack, Nest and Storage.
+primordia-0.26.5.jar
+The Nest grows into the Totem (one pole) with a Nest tab on the Totem, sleeping nests round the Totem for you and your tribe, and respawn beside the pole.
