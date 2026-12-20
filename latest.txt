@@ -1,2 +1,2 @@
-primordia-0.26.1.jar
-Fix: the Nest and Creatures tabs were dimmed over the whole menu
+primordia-0.26.2.jar
+Release creatures to the wild from the Creatures tab; creatures befriended straight into storage get names
