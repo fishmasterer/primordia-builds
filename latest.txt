@@ -1,2 +1,2 @@
-primordia-0.26.6.jar
-A Nest or Totem placement that is refused no longer makes the item in your hand look empty.
+primordia-0.26.7.jar
+Take a meal from the Totem with a button on the Tribe tab; food waiting in the Stores comes out first.
