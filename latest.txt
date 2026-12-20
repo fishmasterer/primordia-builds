@@ -1,2 +1,2 @@
-primordia-0.26.3.jar
-Fix: right-clicking your Nest with the Totem places it instead of opening the Nest screen
+primordia-0.26.4.jar
+Creatures screen: kin fill their own slots at the camp, storage has five pages (300), stats on hover in the tribe stage, and drag and drop between Pack, Nest and Storage.
