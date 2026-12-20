@@ -1,2 +1,2 @@
-primordia-0.25.15.jar
-Controller play (action wheel, stick-pointed wheels), Civilization playtest fixes, more planet regions, change a won city's ways
+primordia-0.25.16.jar
+Creature storage shared by all your Nests (Creatures card), Nest levels 1-5 with more residents and roaming room, Make Home
