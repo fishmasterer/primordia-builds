@@ -1,2 +1,2 @@
-primordia-0.26.2.jar
-Release creatures to the wild from the Creatures tab; creatures befriended straight into storage get names
+primordia-0.26.3.jar
+Fix: right-clicking your Nest with the Totem places it instead of opening the Nest screen
