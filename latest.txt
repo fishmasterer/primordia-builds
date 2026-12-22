@@ -1,10 +1,2 @@
-primordia-0.31.0.jar
-Shipyard: a First ship guide teaches you to build, step by step. Pick what you want (Faster, Tougher and so on) and the list shows what helps.
-Landing deck: ships are now built over a deck round the Launch Pad. Your first one is free.
-Body editor: ready body shapes, six colour schemes and Surprise me, an outline view, and a preview when you point at a part or a scheme.
-Bosses: fights are much shorter and fairer. Undertow and Highwing now fight in phases too.
-Sieges: city walls have engines that shoot back. Use your War Banner by day to open a siege camp, and bring bolt throwers and siege towers. Vehicles beaten in a siege are knocked out, not lost.
-Money: the Civilization stage uses credits too. Market keepers change your emeralds.
-Planets: raise, lower and level the ground from your ship, and draw rivers, from Voyage rank 3.
-The Kiln: something answers when you rekindle it, and gives your town a new tool.
-Tide Pool: four new swimmers, and zap, ink and sucker parts.
+primordia-0.32.0.jar
+Boss fights checked, crippled ships, cockpit views and consoles, first-person ship building, chiefs as bosses, water and sky arenas, Tide Pool swimmers, tribe tools, 24 home bodies, planet character and finds.
