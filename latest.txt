@@ -1,2 +1,8 @@
 primordia-0.32.0.jar
-Boss fights checked, crippled ships, cockpit views and consoles, first-person ship building, chiefs as bosses, water and sky arenas, Tide Pool swimmers, tribe tools, 24 home bodies, planet character and finds.
+Ships: flying is smooth, a beaten ship is crippled (not destroyed) until mended at a dock, and the cockpit console shows where you are and what's nearby. Every seat can see and aim.
+Shipyard: a slimmer screen, joined hulls, paint by section, and building in first person on one shared plan.
+Planets: each planet has its own character, finds that don't repeat, and the Tinter to colour a Living planet.
+Space: clue hunts, relics in ten sets, and empires that remember and have minds of their own.
+Tribes: rival chiefs fight as bosses, tribe tools (weapon racks, chief's staff, alarm drum), and teams form with a handshake.
+Creatures: 24 sculpted home bodies to wear in the editor, wild species that grow with you, and part finds go straight to the editor.
+Tide Pool: a swimmer for every cell mind, and the Old One. Selke and Loft have arenas of their own.
