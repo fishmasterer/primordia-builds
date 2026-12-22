@@ -1,2 +1,2 @@
-primordia-0.26.7.jar
-Take a meal from the Totem with a button on the Tribe tab; food waiting in the Stores comes out first.
+primordia-0.27.0.jar
+The star chart is now a 3D galaxy: scroll from your planets out to the whole spiral and watch your ship fly to dim stars to chart them in your name. The planets you know are at your home star and its neighbours.
