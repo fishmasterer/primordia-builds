@@ -1,10 +1,8 @@
-primordia-0.31.0.jar
-Shipyard: a First ship guide teaches you to build, step by step. Pick what you want (Faster, Tougher and so on) and the list shows what helps.
-Landing deck: ships are now built over a deck round the Launch Pad. Your first one is free.
-Body editor: ready body shapes, six colour schemes and Surprise me, an outline view, and a preview when you point at a part or a scheme.
-Bosses: fights are much shorter and fairer. Undertow and Highwing now fight in phases too.
-Sieges: city walls have engines that shoot back. Use your War Banner by day to open a siege camp, and bring bolt throwers and siege towers. Vehicles beaten in a siege are knocked out, not lost.
-Money: the Civilization stage uses credits too. Market keepers change your emeralds.
-Planets: raise, lower and level the ground from your ship, and draw rivers, from Voyage rank 3.
-The Kiln: something answers when you rekindle it, and gives your town a new tool.
-Tide Pool: four new swimmers, and zap, ink and sucker parts.
+primordia-0.32.0.jar
+Ships: flying is smooth, a beaten ship is crippled (not destroyed) until mended at a dock, and the cockpit console shows where you are and what's nearby. Every seat can see and aim.
+Shipyard: a slimmer screen, joined hulls, paint by section, and building in first person on one shared plan.
+Planets: each planet has its own character, finds that don't repeat, and the Tinter to colour a Living planet.
+Space: clue hunts, relics in ten sets, and empires that remember and have minds of their own.
+Tribes: rival chiefs fight as bosses, tribe tools (weapon racks, chief's staff, alarm drum), and teams form with a handshake.
+Creatures: 24 sculpted home bodies to wear in the editor, wild species that grow with you, and part finds go straight to the editor.
+Tide Pool: a swimmer for every cell mind, and the Old One. Selke and Loft have arenas of their own.
