@@ -1,9 +1,10 @@
-primordia-0.29.0.jar
-Test menu: with cheats on, press U or type /primordia test. Jump to any stage, call any boss or raid, get parts and DNA, travel, or start over.
-Nest: your creatures faint and recover instead of dying. Might shows how strong each one is. Healers mend the pack on the road. Travel free between your Nests from the Nests tab, but not during a migration.
-New parts: Quill back and Acid sac shoot from a distance.
-Fights: Evade is Left Alt, or the left bumper. Tap to sidestep, hold to brace, hold just before a hit to parry. Attacks take longer to wind up and glint before they land.
-Bosses choose who to attack and which move to use, and no longer get stuck in holes or their lairs. Your companions dodge and take places around them.
-Ships: build them from modules, then walk around inside. Rooms follow your design, the windows show the land and ships outside, and two ships can dock.
-Teams share one tribe and one town, on the home planet.
-Fixed: health lost when you log back in or respawn, other players using name tags and leads on your creatures, and text that didn't fit.
+primordia-0.30.0.jar
+Flying: your ship turns to where you look. There is a real cockpit in first person, and the camera sits behind the whole ship in third. Hold Left Alt to look around. Press I to get up from your seat and walk inside; the ship stays in the air.
+Shipyard: a new building screen with top, side, front and free views, and a flight check that says what is missing.
+Body editor: much less lag from the part list, more part categories, and space parts stay hidden until the Space stage.
+Bosses: they fight in phases with signature moves, and get tougher with more players. Hit their soft side or strike while they are spent. They can't be beaten from where they can't reach you, and lairs are wide arenas.
+Empires: hailing one is now a conversation. They have moods, remember what you did, and call you.
+Money: space prices are in credits, kept in your purse or the town fund. Change emeralds at a Trade Post.
+Planets: each has several regions with their own creatures in a new look, and ruins to find.
+Climate tools: change a planet's air and heat from your ship, from Voyage rank 3.
+Fixed: a new ship that ignored the keys, gaps between ship modules, and trees that held a ship down.
