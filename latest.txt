@@ -1,2 +1,2 @@
-primordia-0.27.0.jar
-The star chart is now a 3D galaxy: scroll from your planets out to the whole spiral and watch your ship fly to dim stars to chart them in your name. The planets you know are at your home star and its neighbours.
+primordia-0.28.0.jar
+The Nest is rebuilt: settle creatures in seven roles, keep them fed, bedded and safe, and grow it through five levels, each with its own look. Scouts bring leads and warn of raids. In space there are colonies to grow and rival empires to hail.
