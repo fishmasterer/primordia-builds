@@ -1,10 +1,10 @@
-primordia-0.33.0.jar
-Star travel: a ship charges up, takes time to arrive and regains energy by itself. Plan routes on the map, fly by throttle, and look for a hidden home world.
-Ship fights: 49 new weapons, turrets, shields that refill, aiming at one system, and enemy ships that think. Leave a beaten ship adrift and you can board it.
-Shipyard: 106 new parts, the weapons included. A new or refitted ship now needs a docking collar.
-Ship rooms: Quarters, Bunk room, Galley, Workshop, Gunnery, Sick bay, Engine room, Lab and Chart room, each with a use of its own.
-Empires: gifts, alliances, peace deals, tribute and demands. Jobs can now fail, come in more kinds and form chains.
-Planets: nine shapes of land, weather, their own days and skies, double stars, sick planets and sanctuaries.
-Peoples: tribe camps and walled cities on other planets to deal with on foot, and Monoliths that raise them to an allied empire.
-You: ten philosophies with powers, captain's gear, ten adventures on foot, space weapon body parts, and a Catalogue of all you have met.
-Wild events: nine kinds, from the Night Lurker to Starfall.
+primordia-0.34.0.jar
+Everyone must update: 0.34.0 and 0.33.0 can't play together.
+Shooting: press G for ranged mode, then attack fires and use aims. Each shooting part fires its own way, much further than before.
+Downed: hold X to give up, a Nest gets you back up, and a team that is all down dies instead of waiting.
+Space wars: bomb an empire's cities until they surrender and take the star. Empires now have interceptors, guard ships and merchants, and you can buy an Uber Turret for a colony.
+Crews: everyone aboard is paid, a teammate's ship can patch yours, the star map shows teammates, anyone can answer a raid, and some jobs need two ships.
+Flying: engines fade on long flights, stars drift smoothly and window frames stay still.
+Shipyard: more bridges, rooms and hull shapes, and class C ships can be much bigger. Upgrading no longer gets stuck on "Looking inside".
+Hazards: new meters show what the planet is doing to your body.
+Changed: some philosophies are worked out anew (you are told at login), and Keepsakes and Trophy Racks are gone.
