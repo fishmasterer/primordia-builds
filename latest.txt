@@ -1,8 +1,10 @@
-primordia-0.32.0.jar
-Ships: flying is smooth, a beaten ship is crippled (not destroyed) until mended at a dock, and the cockpit console shows where you are and what's nearby. Every seat can see and aim.
-Shipyard: a slimmer screen, joined hulls, paint by section, and building in first person on one shared plan.
-Planets: each planet has its own character, finds that don't repeat, and the Tinter to colour a Living planet.
-Space: clue hunts, relics in ten sets, and empires that remember and have minds of their own.
-Tribes: rival chiefs fight as bosses, tribe tools (weapon racks, chief's staff, alarm drum), and teams form with a handshake.
-Creatures: 24 sculpted home bodies to wear in the editor, wild species that grow with you, and part finds go straight to the editor.
-Tide Pool: a swimmer for every cell mind, and the Old One. Selke and Loft have arenas of their own.
+primordia-0.33.0.jar
+Star travel: a ship charges up, takes time to arrive and regains energy by itself. Plan routes on the map, fly by throttle, and look for a hidden home world.
+Ship fights: 49 new weapons, turrets, shields that refill, aiming at one system, and enemy ships that think. Leave a beaten ship adrift and you can board it.
+Shipyard: 106 new parts, the weapons included. A new or refitted ship now needs a docking collar.
+Ship rooms: Quarters, Bunk room, Galley, Workshop, Gunnery, Sick bay, Engine room, Lab and Chart room, each with a use of its own.
+Empires: gifts, alliances, peace deals, tribute and demands. Jobs can now fail, come in more kinds and form chains.
+Planets: nine shapes of land, weather, their own days and skies, double stars, sick planets and sanctuaries.
+Peoples: tribe camps and walled cities on other planets to deal with on foot, and Monoliths that raise them to an allied empire.
+You: ten philosophies with powers, captain's gear, ten adventures on foot, space weapon body parts, and a Catalogue of all you have met.
+Wild events: nine kinds, from the Night Lurker to Starfall.
