@@ -1,8 +1,8 @@
-primordia-0.35.0.jar
-Everyone must update: 0.35.0 and 0.34.0 can't play together. Worlds grow for good: the galaxy now has 42,000 stars.
-Money: everything is 50 times larger, prices and savings alike, so you are as rich as before.
-Towns: they earn money, citizens have a mood, and there are new buildings, levels 2 and 3, a look, an anthem and a planner for every plot.
-Vehicles: build them from 313 parts at the Vehicle Workshop, balloons and planes too, and give their crews orders.
-Rival cities: gifts, pacts, tribute, traders and raiders on the roads, and three ways to win each one. Win them all or end in an alliance.
-Wellsprings, super weapons, roads, bridges, tunnels and harbours. Sieges are shorter.
-Ships: 142 more parts, and stronger weapons open as your rank rises.
+primordia-0.36.0.jar
+Everyone must update: 0.36.0 and 0.35.0 can't play together. Worlds from 0.35.0 open as they are.
+Ships: 688 parts, redrawn to real sizes, with taller ships, guns in pairs and rooms in each maker's style. Some parts are weaker than before, so an old ship may say it is short of power; a refit gives back what a part costs now.
+Town Hall: it now runs the town, with seven tabs, a Hall Desk and founding guidance, today's numbers on jobs, ranks and a Needs you list. The Totem hands over to it once a town is founded.
+Teams: teammates may each found their own tribe and town, allied from the start. Only a team's leader can invite, and newcomers are guests for one day unless the leader trusts them.
+Riding your own creatures is gone. If you logged out on your creature's back, you get down when you log in.
+Tribes: rivals, chief's powers, thieves, instrument stands, fishing, Smoke Racks and Auto Fishers. Your creatures moult in the Pen.
+Vanilla ties: wild life shares vanilla's food chain, residents tend furnaces, farms and Crafters, and there are dispensers, Way Signs, a paleontologist villager and the home screen theme.
