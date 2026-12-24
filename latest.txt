@@ -1,10 +1,8 @@
-primordia-0.34.0.jar
-Everyone must update: 0.34.0 and 0.33.0 can't play together.
-Shooting: press G for ranged mode, then attack fires and use aims. Each shooting part fires its own way, much further than before.
-Downed: hold X to give up, a Nest gets you back up, and a team that is all down dies instead of waiting.
-Space wars: bomb an empire's cities until they surrender and take the star. Empires now have interceptors, guard ships and merchants, and you can buy an Uber Turret for a colony.
-Crews: everyone aboard is paid, a teammate's ship can patch yours, the star map shows teammates, anyone can answer a raid, and some jobs need two ships.
-Flying: engines fade on long flights, stars drift smoothly and window frames stay still.
-Shipyard: more bridges, rooms and hull shapes, and class C ships can be much bigger. Upgrading no longer gets stuck on "Looking inside".
-Hazards: new meters show what the planet is doing to your body.
-Changed: some philosophies are worked out anew (you are told at login), and Keepsakes and Trophy Racks are gone.
+primordia-0.35.0.jar
+Everyone must update: 0.35.0 and 0.34.0 can't play together. Worlds grow for good: the galaxy now has 42,000 stars.
+Money: everything is 50 times larger, prices and savings alike, so you are as rich as before.
+Towns: they earn money, citizens have a mood, and there are new buildings, levels 2 and 3, a look, an anthem and a planner for every plot.
+Vehicles: build them from 313 parts at the Vehicle Workshop, balloons and planes too, and give their crews orders.
+Rival cities: gifts, pacts, tribute, traders and raiders on the roads, and three ways to win each one. Win them all or end in an alliance.
+Wellsprings, super weapons, roads, bridges, tunnels and harbours. Sieges are shorter.
+Ships: 142 more parts, and stronger weapons open as your rank rises.
