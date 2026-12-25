@@ -1,8 +1,7 @@
-primordia-0.36.0.jar
-Everyone must update: 0.36.0 and 0.35.0 can't play together. Worlds from 0.35.0 open as they are.
-Ships: 688 parts, redrawn to real sizes, with taller ships, guns in pairs and rooms in each maker's style. Some parts are weaker than before, so an old ship may say it is short of power; a refit gives back what a part costs now.
-Town Hall: it now runs the town, with seven tabs, a Hall Desk and founding guidance, today's numbers on jobs, ranks and a Needs you list. The Totem hands over to it once a town is founded.
-Teams: teammates may each found their own tribe and town, allied from the start. Only a team's leader can invite, and newcomers are guests for one day unless the leader trusts them.
-Riding your own creatures is gone. If you logged out on your creature's back, you get down when you log in.
-Tribes: rivals, chief's powers, thieves, instrument stands, fishing, Smoke Racks and Auto Fishers. Your creatures moult in the Pen.
-Vanilla ties: wild life shares vanilla's food chain, residents tend furnaces, farms and Crafters, and there are dispensers, Way Signs, a paleontologist villager and the home screen theme.
+primordia-0.36.1.jar
+Everyone who plays together should update at the same time. Worlds from 0.36.0 open as they are.
+Fixed: the game crashed when a Nest Healer had nobody left to heal and no egg to sit by.
+Creature editor: parts can be dragged, resized and turned again. Horns, spikes and plates now show at the size they were given.
+First person: you see your creature's own arm or mouth, and the pilot sits in the middle of the cockpit again.
+Colonies: houses you build by hand and your own designs count, a Cargo tab sends barrels to another colony or home, and galaxy planets send some of their own mineral.
+Music: new tracks in the journal, the creature editor and space. The download is bigger because of them.
