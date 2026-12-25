@@ -1,7 +1,4 @@
-primordia-0.36.1.jar
-Everyone who plays together should update at the same time. Worlds from 0.36.0 open as they are.
-Fixed: the game crashed when a Nest Healer had nobody left to heal and no egg to sit by.
-Creature editor: parts can be dragged, resized and turned again. Horns, spikes and plates now show at the size they were given.
-First person: you see your creature's own arm or mouth, and the pilot sits in the middle of the cockpit again.
-Colonies: houses you build by hand and your own designs count, a Cargo tab sends barrels to another colony or home, and galaxy planets send some of their own mineral.
-Music: new tracks in the journal, the creature editor and space. The download is bigger because of them.
+primordia-0.36.2.jar
+Everyone must update: 0.36.2 can't play with older versions. Worlds from 0.36.1 open as they are.
+Planets: grass and leaves come in each planet's own colours, on planets you already visited too. Home stays green.
+Skies: suns, moons, giants and rings are round with pixel edges, moons hide the sun they pass, and the story planets show their own star's sun.
