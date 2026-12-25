@@ -1,4 +1,10 @@
-primordia-0.36.2.jar
-Everyone must update: 0.36.2 can't play with older versions. Worlds from 0.36.1 open as they are.
-Planets: grass and leaves come in each planet's own colours, on planets you already visited too. Home stays green.
-Skies: suns, moons, giants and rings are round with pixel edges, moons hide the sun they pass, and the story planets show their own star's sun.
+primordia-0.37.0.jar
+Everyone must update: 0.37.0 can't play with older versions. Worlds from 0.36.2 open as they are.
+Tribes: music is a rhythm game on Z, X and C (play on your own Totem to practise). Trade is deals with deadlines, then a pact you haggle with the chief. Rival camps keep a day, their chiefs talk, and taking from their barrels is theft.
+Home finds: bone fields, empty nests, crashed ships, bone heaps, old camps and the Bone Arch. The first four are only in land nobody has visited yet.
+Vehicles: a new workshop editor. Planes bank, boats rock and carry sail, and there are Rail cars and boring wagons.
+Spice now comes from a cave under each Spice wellspring. A wellspring you already hold keeps giving a little above ground until its cave is reached.
+Cities: play sets to win a crowd, rival cities come with offers, damaged vehicles mend at home, and the Atlas is a painted map of where you have been.
+Space: planets, suns and the galaxy map are redrawn, globes show the real land, you land where you aim, and your own places are pinned.
+Creature editor: pick exactly the part you point at, a gallery of bodies, and your DNA always in view.
+Fixed: you wake at your Nest again after placing a Totem on it. Companions that get lost go home to the Nest.
