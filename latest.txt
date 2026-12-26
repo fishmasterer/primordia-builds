@@ -1,8 +1,13 @@
-primordia-0.38.0.jar
-Everyone must update: 0.38.0 can't play with older versions. Worlds from 0.37.0 open as they are.
-Sieges: a War Banner now makes a camp where your town builds ladders, rams, towers and catapults. Sound the assault when you like, day or night. Gates have health, ladders go up the wall, and three waves hold the square.
-Vehicles: half as big again, with twelve new ready-made ones. You can stand on any of them and ride along, and the workshop builds one in under a minute.
-Ship fights: a panel shows the other ship's shield, hull and systems and what to do next, every hit is marked, and near misses land.
-Tribes: a camp can live inside a mountain, on a cliff or in a dome, raiders come in by its entrance, and a room you dug can be a hut.
-Space: planets in the sky are finely drawn balls that stay put.
-Fixed: ships that fly themselves no longer end up inside each other. A hail no longer covers the goal text.
+primordia-0.39.0.jar
+Back up your world first. Everyone must update: 0.39.0 can't play with older versions. Worlds from 0.38.0 open in it.
+Your town: plan it on a map, pencil in buildings for later, and let citizens fill whole wards. A City can grow into a Great City. The town wall now follows the land.
+People: buy families in nearby cities, do them favours, and run crews with a leader, a daily goal and a speciality.
+Army: the Barracks raises squads of troops in six tiers. Desert towns have twenty troops of their own.
+Rival cities: up to 80 people live their day in each. Cities stand in civilizations of two or three under one ruler, with a war map at your Hall. Prices follow what a city has in stock.
+Rulers: demand tribute, ask for an embargo or name an enemy. With three or more players, a leader can name a Marshal, an Envoy and a Treasurer.
+Sieges: defenders wind up their blows, so you can see them coming. Nobody can dig, build or fly over a city under siege.
+Land: new desert, snow and swamp cities are built in their land's own style. A new world starts with three small tribes and two villages.
+Creatures: wild longnecks hold their necks up. In the Tide Pool you see further as you grow, with new sound under water.
+To try it: press U, pick a system on the Try it page and press Set it up. Needs cheats on. The army and the first tribes and villages aren't on that page yet.
+Not in the Journal yet: the army, demands on rulers, the first tribes and villages, and the locked ground of a siege.
+Nobody has seen these in the real game yet: the Army pages, the war map, swamp cities, demands on rulers, the new longneck necks, the first tribes and villages, and the locked ground of a siege. Tell us if something looks wrong.
