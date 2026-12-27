@@ -1,22 +1,26 @@
-primordia-0.41.0.jar
-Back up your world first. Everyone must update: 0.41.0 can't play with older versions. Worlds from 0.40.1 open in it.
-New: hire troops one by one in cities, villages and tribes, and lead them from the Party screen (O). Your old squads become troops. Troops no longer take up Houses.
-New: people move into empty Houses by themselves each dawn. Buying families is gone, and so are the favours families asked for.
-New: a Market in every city. Prices follow what the city has and needs, and you see them before you trade.
-New: shape your own claws from four pieces in the creature editor, once you reach Tribe.
-New: breath, gills, lungs and dark sight. Fins no longer stop you drowning. If your body already swims, you get Gill slits free.
-New: Begin in the Sea plays an opening scene with a ship. You can shorten it or turn it off.
-New: a new world begins on a ledge over a valley, just before dawn.
-Better: the creature editor has a new look, a real place behind your creature, and parts that spring into place.
-Better: a glowing body lights the dark around it.
-Better: creatures cast their own shadows, leave footprints, get wet and muddy, and have living eyes. Marks on the ground show where a heavy blow will land.
-Better: new creature voices, fight sounds and quiet background sounds for places.
-Better: eleven apexes have new bodies, and the Redcrag Ravager has attacks of its own. Apexes already standing in your world keep their old body.
-Better: the army battle screen is one thin line at the top, with a small mark over each group.
-Better: hits in army battles shove, throw up chips and sound heavier. The dead stay where they fell.
-Better: taiga, savanna and jungle cities have their own look. Gatehouses go up whole.
-Better: in splitscreen each window keeps its own controller, and more of the game works on a controller.
-Fixed: parked ships stand still. Their ramp comes down once, and you can walk up it.
-Fixed: you and your companions fit through doors, and you fit up ladders. An alpha counts as its herd's species.
-Servers: the settings townFamilies and townFamiliesMost are now townNewcomers and townNewcomersMost. If you changed the old ones, set the new ones again.
-Not seen in the real game yet: a companion waiting ashore for you, taking recruits by force, splitscreen with real controllers, and the opening scene with a friend. The new sounds play, but nobody has judged how loud they are in the game. Tell us if something looks or sounds wrong.
+primordia-0.42.0.jar
+Back up your world first. Everyone must update: 0.42.0 can't play with older versions. Worlds from 0.41.0 open in it.
+Try first: start a new world and Begin in the Sea. Hunt, grow a step and pick a part. Then befriend a wild creature by answering what its body does.
+Try first in an old world: use your Totem or your Town Hall. Both screens are new, and so is the Journal (J).
+Spawnling: new look, new sea life, and hunting you can win. Swim into prey mouth first to bite it. Hunters flee once you outgrow them.
+Spawnling: each growth step lets you choose between two parts. You can leave the pool by the shore, the open sea or the caves.
+Pop-ups are now a few plain words at the side, with danger at the top. The Spawnling has one growth bar.
+Creature: befriend by reading its mood and answering in time. The label over a creature's head shows what it is.
+Creature: new apexes in the desert, the forest and the swamp. The others fight and die each in their own way.
+Creature: homes under water and underground, finer mouths, legs and tails, and light that comes from the part that glows.
+Creature: Begin on Land has an opening of its own.
+Tribe: found your tribe at the Totem. Your camp grows a worn floor, a fire, a gate and a fence, and kin dress for their jobs.
+Tribe: each of your kin has a face, a knack and a story. Rival tribes each want something different, and look different.
+Tribe: kin move as they fish, harvest, build and chop, so you can see what each is doing.
+Tribe: crafted weapons for your tail and your jaws, and championships with a weapon as the prize.
+Town: one screen for the town, a planner that shows the real town from above, and a bargaining table for deals with chiefs.
+Town: the People and Work pages are places in your own town, where you click a House or a crew.
+Town: heroes have a page, a story and a duty: captain or governor. Lords and robbers travel the roads between cities.
+Town: buy a workshop in another city from its market keeper. It earns for you, and trading skill lowers the keeper's cut.
+Town: a Vehicle Workshop has a pad where you see your vehicle being built. Wrecks can be found and mended, and designs are never lost.
+War: battles start when you say so and end with a tally. You can take captives and spoils, and sieges go in phases.
+War: armies cost three times as much, tier III and up more still, and most of the fallen now die.
+Ship: walk in through the open doorway. Rooms have lockers, tables and screens that work, and your own creatures can be the crew.
+Fixed: a companion that can't follow you into deep water goes ashore and waits. Companions no longer hurt themselves jumping.
+Not seen in the real game yet: two players or splitscreen, a controller, kin at their new work moves, a tribe raid, battles of a hundred a side, fighting beside your own troops, and a companion waiting ashore.
+Known: pop-ups at the right can cover your goals for a few seconds. A fix is on its way.
