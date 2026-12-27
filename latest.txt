@@ -1,13 +1,22 @@
-primordia-0.40.1.jar
-Back up your world first. Everyone must update: 0.40.1 can't play with older versions. Worlds from 0.40.0 open in it.
-Better close fighting on battlefields: soldiers rear back before they strike, guard, wait for an opening, and step back when badly hurt so someone fresh takes their place.
-Fear spreads: a few soldiers run first and their friends waver, instead of a whole group breaking at once. Battles last longer.
-Fixed: soldiers from rival cities had about twice the health they should.
-Fixed: "Your army is stronger" now counts how strong each body is, not only numbers and ranks.
-Fixed: a soldier stuck behind rocks could keep a won battle going until it ended in a draw.
-Fixed: troops crowd into each other less, and troops falling back no longer walk off the field.
-Fixed: you are brought to a battle even while gliding, falling or jumping. Tips stay off the screen during a battle.
-Fixed: rival cities and camps are no longer placed in water. Unbuilt ones stuck in water in your world move to land by themselves.
-Try a battle safely with cheats on: /primordia battlefield fight. Hold H for orders.
-Seen in the real game: one battle of 32 against 32, up close. Crowds still press together where the lines meet.
-Not seen in the real game yet: the glint before a blow lands on you, sparks from a guarded blow, the talk with an enemy army, small fights where you stand, and the knocked out lying down. Tell us if something looks wrong.
+primordia-0.41.0.jar
+Back up your world first. Everyone must update: 0.41.0 can't play with older versions. Worlds from 0.40.1 open in it.
+New: hire troops one by one in cities, villages and tribes, and lead them from the Party screen (O). Your old squads become troops. Troops no longer take up Houses.
+New: people move into empty Houses by themselves each dawn. Buying families is gone, and so are the favours families asked for.
+New: a Market in every city. Prices follow what the city has and needs, and you see them before you trade.
+New: shape your own claws from four pieces in the creature editor, once you reach Tribe.
+New: breath, gills, lungs and dark sight. Fins no longer stop you drowning. If your body already swims, you get Gill slits free.
+New: Begin in the Sea plays an opening scene with a ship. You can shorten it or turn it off.
+New: a new world begins on a ledge over a valley, just before dawn.
+Better: the creature editor has a new look, a real place behind your creature, and parts that spring into place.
+Better: a glowing body lights the dark around it.
+Better: creatures cast their own shadows, leave footprints, get wet and muddy, and have living eyes. Marks on the ground show where a heavy blow will land.
+Better: new creature voices, fight sounds and quiet background sounds for places.
+Better: eleven apexes have new bodies, and the Redcrag Ravager has attacks of its own. Apexes already standing in your world keep their old body.
+Better: the army battle screen is one thin line at the top, with a small mark over each group.
+Better: hits in army battles shove, throw up chips and sound heavier. The dead stay where they fell.
+Better: taiga, savanna and jungle cities have their own look. Gatehouses go up whole.
+Better: in splitscreen each window keeps its own controller, and more of the game works on a controller.
+Fixed: parked ships stand still. Their ramp comes down once, and you can walk up it.
+Fixed: you and your companions fit through doors, and you fit up ladders. An alpha counts as its herd's species.
+Servers: the settings townFamilies and townFamiliesMost are now townNewcomers and townNewcomersMost. If you changed the old ones, set the new ones again.
+Not seen in the real game yet: a companion waiting ashore for you, taking recruits by force, splitscreen with real controllers, and the opening scene with a friend. The new sounds play, but nobody has judged how loud they are in the game. Tell us if something looks or sounds wrong.
