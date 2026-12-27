@@ -1,13 +1,13 @@
-primordia-0.40.0.jar
-Back up your world first. Everyone must update: 0.40.0 can't play with older versions. Worlds from 0.39.1 open in it.
-Battles: your marching squads can now fight. On the Army page press March, then lead them out. A hostile city's army within 96 blocks is announced. Within 40 blocks it stops to talk: fight, turn away, or send a much weaker one home.
-Big fights (six or more a side, sixteen in all) go to a battlefield. Smaller ones happen where you stand. Whoever dies is gone for good, and leaving is losing.
-Try one safely with cheats on: /primordia battlefield fight. Nobody of yours is at risk. /primordia battlefield army uses your marching squads, with real losses. /primordia battlefield horn starts early, and leave gets you out.
-Orders in a battle: tap H to call everyone to you. Hold H and press 1 to 7 to pick troops (0 for all), left click to send them, right click to attack, scroll to change shape. Q follow, E charge, R hold, F fall back, C hold shots, G captain's own call.
-With H held, hold Tab for the order wheel, point, and let go of Tab. M opens the battle map.
-Rival cities now send their raiders on foot, so you can meet them on the way.
-Army: savanna, jungle, coast and hills towns raise their own troops. City guards fight without weapons, and those knocked out in a battle lie down.
-Music: 45 harder songs.
-Know before you fight: "Your army is stronger" counts numbers and ranks, not how strong each body is. In a test, 22 of a weak species lost to 8 of a strong one.
-Seen in the real game: a battle of 32 against 32 from start to end, its orders, wheel and map. Troops crowd into each other when lines meet.
-Nobody has seen these in the real game yet: the talk with an enemy army, small fights where you stand, the knocked out lying down, and the last four lands' troops. Tell us if something looks wrong.
+primordia-0.40.1.jar
+Back up your world first. Everyone must update: 0.40.1 can't play with older versions. Worlds from 0.40.0 open in it.
+Better close fighting on battlefields: soldiers rear back before they strike, guard, wait for an opening, and step back when badly hurt so someone fresh takes their place.
+Fear spreads: a few soldiers run first and their friends waver, instead of a whole group breaking at once. Battles last longer.
+Fixed: soldiers from rival cities had about twice the health they should.
+Fixed: "Your army is stronger" now counts how strong each body is, not only numbers and ranks.
+Fixed: a soldier stuck behind rocks could keep a won battle going until it ended in a draw.
+Fixed: troops crowd into each other less, and troops falling back no longer walk off the field.
+Fixed: you are brought to a battle even while gliding, falling or jumping. Tips stay off the screen during a battle.
+Fixed: rival cities and camps are no longer placed in water. Unbuilt ones stuck in water in your world move to land by themselves.
+Try a battle safely with cheats on: /primordia battlefield fight. Hold H for orders.
+Seen in the real game: one battle of 32 against 32, up close. Crowds still press together where the lines meet.
+Not seen in the real game yet: the glint before a blow lands on you, sparks from a guarded blow, the talk with an enemy army, small fights where you stand, and the knocked out lying down. Tell us if something looks wrong.
