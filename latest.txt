@@ -1,26 +1,29 @@
-primordia-0.42.0.jar
-Back up your world first. Everyone must update: 0.42.0 can't play with older versions. Worlds from 0.41.0 open in it.
-Try first: start a new world and Begin in the Sea. Hunt, grow a step and pick a part. Then befriend a wild creature by answering what its body does.
-Try first in an old world: use your Totem or your Town Hall. Both screens are new, and so is the Journal (J).
-Spawnling: new look, new sea life, and hunting you can win. Swim into prey mouth first to bite it. Hunters flee once you outgrow them.
-Spawnling: each growth step lets you choose between two parts. You can leave the pool by the shore, the open sea or the caves.
-Pop-ups are now a few plain words at the side, with danger at the top. The Spawnling has one growth bar.
-Creature: befriend by reading its mood and answering in time. The label over a creature's head shows what it is.
-Creature: new apexes in the desert, the forest and the swamp. The others fight and die each in their own way.
-Creature: homes under water and underground, finer mouths, legs and tails, and light that comes from the part that glows.
-Creature: Begin on Land has an opening of its own.
-Tribe: found your tribe at the Totem. Your camp grows a worn floor, a fire, a gate and a fence, and kin dress for their jobs.
-Tribe: each of your kin has a face, a knack and a story. Rival tribes each want something different, and look different.
-Tribe: kin move as they fish, harvest, build and chop, so you can see what each is doing.
-Tribe: crafted weapons for your tail and your jaws, and championships with a weapon as the prize.
-Town: one screen for the town, a planner that shows the real town from above, and a bargaining table for deals with chiefs.
-Town: the People and Work pages are places in your own town, where you click a House or a crew.
-Town: heroes have a page, a story and a duty: captain or governor. Lords and robbers travel the roads between cities.
-Town: buy a workshop in another city from its market keeper. It earns for you, and trading skill lowers the keeper's cut.
-Town: a Vehicle Workshop has a pad where you see your vehicle being built. Wrecks can be found and mended, and designs are never lost.
-War: battles start when you say so and end with a tally. You can take captives and spoils, and sieges go in phases.
-War: armies cost three times as much, tier III and up more still, and most of the fallen now die.
-Ship: walk in through the open doorway. Rooms have lockers, tables and screens that work, and your own creatures can be the crew.
-Fixed: a companion that can't follow you into deep water goes ashore and waits. Companions no longer hurt themselves jumping.
-Not seen in the real game yet: two players or splitscreen, a controller, kin at their new work moves, a tribe raid, battles of a hundred a side, fighting beside your own troops, and a companion waiting ashore.
-Known: pop-ups at the right can cover your goals for a few seconds. A fix is on its way.
+primordia-0.43.0.jar
+Back up your world first. Everyone must update: 0.43.0 can't play with older versions. Worlds from 0.42.0 open in it.
+Try first: press I for your skills. You now learn 15 skills by doing, with levels, attributes and focus points, and you start with points for the stages you have already played.
+Try first in a town: talk to a governor, and open the Party screen (O), the town sheet and the Atlas. They are now real places instead of flat pages.
+Before you play an old town: a rival ruler at war with you can now besiege it and take it, if their troops hold its square for 2 minutes with nobody of yours in it. Nothing you built or own is lost, and you can win it back. The server setting townsCanBeTaken turns this off, and townWars keeps your town out of the wars altogether.
+Skills: heroes learn too. Points your heroes had, your trade rank and your carving skill carry over. Finished stages give points, and old worlds get theirs once.
+Skills: 59 talents in Scouting, Leading, Healing, Trading, Providing and Building. At some levels you pick one of two, for good. The other skills get theirs in the next update.
+Skills: levels come slowly for now. The next update makes them faster and takes nothing away. The server setting learningSpeed changes it too. Tactics does very little yet.
+Trade rank now follows your Trading skill. Workshops and caravans teach you nothing while you are away.
+Scouting: read footprints on the ground, and see further as you learn.
+Creature: gliding has momentum, three wingbeats and new wings. Befriending happens through your own eyes.
+Creature: apexes on the coast, in the hills, the savanna, taigas and open snow, each with a voice of its own.
+Sea and caves: finds to discover, cave gardens, new creatures and four big fights. Tribes live down there and come up to trade at Meeting Stones, and your own tribe can live on the sea floor.
+Tribe: place a hut where the mouse points, and click kin to pick them. Every job has moves of its own.
+Town: your citizens can level the ground, with streets, steps and stone walls. An old town is asked first.
+Town: caravans of your own led by a hero, trade agreements, and cities you can buy from their ruler.
+Civilization: a new display. Your party's troops, food and morale, or your town's money, sit in the bottom left corner. News waits as a small picture until you press J, buttons under your inventory open the main screens, and a battle says who fell.
+Cities: a new world has big cities, each with its own plan and a colosseum with championships. One city lies on the sea floor and one in the caves. In an old world, cities you have been to stay as they are.
+War: civilizations go to war and make peace by themselves. Lords gather armies, besiege cities and castles, and can fall in battle.
+War: castles to besiege and hold, tribes that belong to a city, and peace that can be bought.
+War: once your town has finished the Civilization stage, its leader can open a conquest of 53 cities and 67 castles.
+Battles: hundreds a side, with reserves who wait their turn. Soldiers have courage and skill of their own, and heroes fight in the lines.
+Vehicles: farm, log, trawl, pave roads, bore tunnels, haul goods, and sleep or cook aboard. Build two of your own without a town.
+Ship: rooms have their own light, sounds, lockers and centrepieces. Cook meals, grow plants in the Greenhouse, choose where to go at the Chart table and study creatures in the Lab.
+Ship: the hold is a locker you look into, with a search.
+Weapons: crafted weapons for parts that shoot, weapons to give your troops, and cities that order them.
+Fixed: pop-ups no longer cover your goals, eyes sit right on every body, the giant in the land opening stands on the ground, and towns draw faster.
+Known: a companion that can't follow you into deep water floats beside you instead of waiting ashore. The big title when you crawl ashore covers the pop-ups for a few seconds.
+Not seen in the real game yet: two players or splitscreen, a controller, rival tribes' camps, tribes and cities on the sea floor and in the caves, a rival taking your town, the thick of a battle with over a hundred a side, heroes in a big battle, a long glide, and the fixed cloaks and crowns of lords and rulers.
