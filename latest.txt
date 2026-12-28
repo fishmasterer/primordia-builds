@@ -1,29 +1,36 @@
-primordia-0.43.0.jar
-Back up your world first. Everyone must update: 0.43.0 can't play with older versions. Worlds from 0.42.0 open in it.
-Try first: press I for your skills. You now learn 15 skills by doing, with levels, attributes and focus points, and you start with points for the stages you have already played.
-Try first in a town: talk to a governor, and open the Party screen (O), the town sheet and the Atlas. They are now real places instead of flat pages.
-Before you play an old town: a rival ruler at war with you can now besiege it and take it, if their troops hold its square for 2 minutes with nobody of yours in it. Nothing you built or own is lost, and you can win it back. The server setting townsCanBeTaken turns this off, and townWars keeps your town out of the wars altogether.
-Skills: heroes learn too. Points your heroes had, your trade rank and your carving skill carry over. Finished stages give points, and old worlds get theirs once.
-Skills: 59 talents in Scouting, Leading, Healing, Trading, Providing and Building. At some levels you pick one of two, for good. The other skills get theirs in the next update.
-Skills: levels come slowly for now. The next update makes them faster and takes nothing away. The server setting learningSpeed changes it too. Tactics does very little yet.
-Trade rank now follows your Trading skill. Workshops and caravans teach you nothing while you are away.
-Scouting: read footprints on the ground, and see further as you learn.
-Creature: gliding has momentum, three wingbeats and new wings. Befriending happens through your own eyes.
-Creature: apexes on the coast, in the hills, the savanna, taigas and open snow, each with a voice of its own.
-Sea and caves: finds to discover, cave gardens, new creatures and four big fights. Tribes live down there and come up to trade at Meeting Stones, and your own tribe can live on the sea floor.
-Tribe: place a hut where the mouse points, and click kin to pick them. Every job has moves of its own.
-Town: your citizens can level the ground, with streets, steps and stone walls. An old town is asked first.
-Town: caravans of your own led by a hero, trade agreements, and cities you can buy from their ruler.
-Civilization: a new display. Your party's troops, food and morale, or your town's money, sit in the bottom left corner. News waits as a small picture until you press J, buttons under your inventory open the main screens, and a battle says who fell.
-Cities: a new world has big cities, each with its own plan and a colosseum with championships. One city lies on the sea floor and one in the caves. In an old world, cities you have been to stay as they are.
-War: civilizations go to war and make peace by themselves. Lords gather armies, besiege cities and castles, and can fall in battle.
-War: castles to besiege and hold, tribes that belong to a city, and peace that can be bought.
-War: once your town has finished the Civilization stage, its leader can open a conquest of 53 cities and 67 castles.
-Battles: hundreds a side, with reserves who wait their turn. Soldiers have courage and skill of their own, and heroes fight in the lines.
-Vehicles: farm, log, trawl, pave roads, bore tunnels, haul goods, and sleep or cook aboard. Build two of your own without a town.
-Ship: rooms have their own light, sounds, lockers and centrepieces. Cook meals, grow plants in the Greenhouse, choose where to go at the Chart table and study creatures in the Lab.
-Ship: the hold is a locker you look into, with a search.
-Weapons: crafted weapons for parts that shoot, weapons to give your troops, and cities that order them.
-Fixed: pop-ups no longer cover your goals, eyes sit right on every body, the giant in the land opening stands on the ground, and towns draw faster.
-Known: a companion that can't follow you into deep water floats beside you instead of waiting ashore. The big title when you crawl ashore covers the pop-ups for a few seconds.
-Not seen in the real game yet: two players or splitscreen, a controller, rival tribes' camps, tribes and cities on the sea floor and in the caves, a rival taking your town, the thick of a battle with over a hundred a side, heroes in a big battle, a long glide, and the fixed cloaks and crowns of lords and rulers.
+primordia-0.44.0.jar
+Back up your world first. Everyone must update: 0.44.0 can't play with older versions. Worlds from 0.43.0 open in it.
+Before you open an old world: many buildings mend or rebuild themselves over the first minutes and days. City gates, houses, lamps and ladders are put right, big cities and castles get a great hall, and your own raised buildings get grander looks for nothing. What players built stays.
+Try first: lay siege to a city with troops along. Your troops form up, take your orders (hold H), push the ram and tower, and climb ladders. The city is yours when its defenders are beaten, and there is no square to hold.
+Try first in a town: raise its level. The Hall, walls, streets and houses get grander with each one, and a Great City can grow into a Capital, 183 blocks across.
+Sieges: both sides hold their places for up to a minute first. B with the orders key sounds the horn. If enough defenders run, the last fight is in the great hall.
+Sieges: you can send your troops to storm a city without you, and the screen says how likely they are to take it. Your troops no longer give up because you are away.
+Sieges: a strong city is a harder fight than before. Lords ride to relieve a besieged city, and walls can break in a second place.
+Sieges: troops fetch siege ladders, lean them on the wall and climb them, and your companions follow you up. Defenders can push a ladder off. You can come upon rival lords besieging a city.
+Battles: lay stakes and barricades before the horn. Enemy armies lay theirs too.
+Lords: talk to them on the road, fight them, bargain, or pay for safe passage. One who is stronger comes after you. A beaten lord can be your captive, held in the jail and ransomed.
+Lords: they size up every army near them, help each other, and walk in and out of cities by the gate.
+Lords: they pay for food in cities, sell their loot there, and carry their hurt.
+Roads: speak to robbers and caravans. Robbers come after you, their hideouts can be attacked, and beaten troops may turn robber. Saving a caravan earns thanks.
+Cities: everybody can be talked to. New are a tavern with heroes and soldiers for hire, a back street with a gang leader, a jail, a smith who lends you the forge, and people who ask for help with real trouble.
+Cities: a lord receives in a great hall. The guards let friends in and take a bribe from others.
+Cities: tribes send food by cart, empty markets make a city hungry, and robbed roads make it less safe. Civilizations pave their own roads.
+Cities: Offer works when you buy a city, and you can build in any city you hold.
+Colosseum: its fights are now in a far larger arena made for the city's land. New square cities get a small gatehouse in place of the old one.
+Town: citizens fill empty wards with homes, gardens, orchards and market yards. A switch in the planner turns that off.
+Raiding a tribe: your troops now fight beside you, and a bar shows how long the looting takes.
+King of creatures: a new ending for the Creature stage. Beat or befriend the apex of each of twelve lands. The Journal's Crown page shows them, and each fight has an arena of its own for up to 4 players.
+King of creatures: befriending an apex is a trial. Dodge its attacks without striking back, then answer its moods in time. It is harder in harder lands.
+King of creatures: founding a tribe ends the chase, and the Totem warns you first.
+King of the world: whoever wins the conquest wears a crown and gets a monument. Placing a Launch Pad takes a town out of the conquest.
+Fighting: your own body does the hitting. A sword in hand adds only a little, and enchanted books go on the weapons you make.
+Skills: all 165 talents are in, you learn faster, and heroes learn ten skills. Scouting opens in Civilization.
+Growth: evolution goes on past level 5, and DNA has uses in Space.
+Ship: the dock shows your ships on the pad, the Ship Display is live, the ship editor is new, and the ship no longer shakes through the open door.
+Sea: light, plankton and glowing reefs in every sea, and companions work at an underwater Nest.
+Creatures: legs grow out of the body, and your arm or mouth in first person is much smaller.
+Journal: a new Rulers page looks up every lord you have met.
+Fixed: the ladder up to the Greenhouse is clear, also in ships you already have, the Atlas pointer, troops on roofs, wild creatures living in cities, line-ups hidden by walls, Other towns floating in space, and governors stuck at doors.
+Faster: towns and big battles draw faster, and servers with many players stutter less.
+Known: on a steep hillside the siege tower can get stuck on its way to the wall, and a ram can stop a few blocks short of the gate. Leaves of a tree that was cleared for a town can hang in the air. The tip cards can cover the bar at the top of a small window. The dock's view of your ship can be blocked by a building close by.
+Not seen in the real game yet: troops climbing the ladders, a lord in a great hall, a fight in the colosseum, the king of creatures fights, the crown and monument in place, the fight in a battle after the horn, two players or splitscreen, a controller, and the speed on a computer with a graphics card.
