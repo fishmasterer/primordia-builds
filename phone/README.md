@@ -12,11 +12,11 @@ This is a first test: nobody has played it on a phone yet, so it may be slow or 
 4. Tap **Add Account** on the right, choose **Microsoft** and sign in with the account that owns Minecraft.
 5. Tap the **download arrow** at the top, then **Modpack** on the left, then **Import Modpack** on the right.
 6. Zalith warns that modpacks may crash: tap **Import**. In the file list, open the menu at the top left, choose **Downloads** and pick `primordia-phone.zip`.
-7. Keep the name Primordia and tap **Confirm**. It downloads Minecraft, about 900 MB, so stay on Wi-Fi and leave the app open until it says it is done.
+7. Keep the name Primordia and tap **Confirm**. It downloads Minecraft, about 900 MB, so stay on Wi-Fi and leave the app open until it says **Import Successful**. The screen may go white for a while: that is normal. If it says **Import Failed**, do steps 5 to 7 again; it keeps what it already has.
 
 ## Play
 
-1. Pick **Primordia** in Zalith and press **Launch**.
+1. On Zalith's main screen, with **Primordia** at the bottom right, tap **Launch**.
 2. The screen stays black for a few minutes the first time, while Primordia downloads. Leave it open.
 3. Start a new world and play.
 
