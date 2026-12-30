@@ -9,3 +9,7 @@ Playtest builds of the Primordia mod (Minecraft 1.21.1, NeoForge). This repo onl
 3. Right-click **Play Primordia** and choose **Open** (only needed the first time, because macOS doesn't know the file yet). After that, just double-click it.
 
 It sets up a "Primordia" instance in Prism by itself, and downloads the newest build every time you launch, so you never update anything by hand. The first start takes a few minutes while Minecraft downloads.
+
+## Friends on Android
+
+`docs/` is the page an invite link opens, with the Android app (`docs/Primordia.apk`). The app needs an invite from the person whose game it is. The source is in [primordia](https://github.com/fishmasterer/primordia) under `android/`.
