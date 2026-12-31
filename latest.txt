@@ -1,26 +1,23 @@
-primordia-0.46.1.jar
-Back up your world first. Everyone must update: 0.46.1 can't play with older versions. Worlds from 0.45.0 and 0.46.0 open in it.
-Fixed in 0.46.1: Sneak in a full sprint slides, and Jump in a slide pounces. A body rears up in time before a two-block ledge.
-Fixed in 0.46.1: a Vehicle Workshop, Town Hall, Claim Post, Launch Pad, Embassy or Uber Turret that is refused its place stays in your bar, and the Workshop screen updates when the builders have cleared the pad.
-Try first: found a town from your tribe and watch it become a city. Then open the town screen: Spice, Income, Build and Cities are the four steps of the stage.
-Civilization: it now runs on one loop. Hold spice wellsprings, earn money at every dawn, build vehicles, and win cities by Force, Influence or Trade.
-Civilization: every city has one bar for each of the three ways, and each way is open, half open or shut. The town screen and the Atlas show which, and who leads.
-Civilization: winning or losing a city has a scene of its own, with one scene for several cities at once.
-Your town: Mood, shown in pips, comes from six sources and sets what the town pays. Low Mood brings a riot in the square, high Mood a street party.
-Your town: one Defenders number in place of Security and Militia. Rival garrisons are smaller.
-Your town: levels are bought with money, and Cheer turns into money. A Works shows what it would earn before you place it.
-Your town: citizens find their own work. You give jobs only to those you know by name.
-Your town: its first six soldiers eat nothing. The rest eat food in place of pay.
-Standing: one for each civilization, in place of one for each city.
-Vehicles: they cost money as well as items, and land, sea and air each have a limit. The Workshop guides a town to its first one.
-Vehicles: a creature drives, and you choose who. Crews fly balloons and planes. Vehicles ride over rough ground and lean with it.
-Cities: win a city's own tribes with songs, goods or a raid, and they move its bars.
-First city: new things are shown one at a time, and the town walks you through its money and Mood.
-Movement: bodies walk, run and gallop with weight, skid on water, lean and climb smoothly, and leap ledges up to two blocks high. They can pounce too.
-Tribe: giant hunts, battle orders (Work, Follow, Charge, Hold), Move camp, swapping goods with rival tribes, a song match against another player, and bodies shaped for fighters and workers.
-Tribe: fights use the colosseum's moves, huts cost wood and stone, and the Larder smokes food.
-Creatures: small bodies see ahead through plants and can rear up to look. Wild species belong to their biome in new worlds. Dig up your own bones to get your things back.
-Creatures: the hatchery. The land round an egg and its warmth shape the hatchling.
-Apexes: eight new moves for the first four, and each has its own health bar.
-Phone: Primordia plays by touch from an Android phone, with a shared world.
-Not seen in the real game yet: the riot in the square, a rival city's page, the news lines after a city is won, the water skid, the guided first vehicle, and the dawn line over the Hall.
+primordia-0.47.0.jar
+Back up your world first. Everyone must update: 0.47.0 can't play with older versions. Worlds from 0.45.0, 0.46.0 and 0.46.1 open in it.
+Try first: win a second city and watch a rival nation answer. The Atlas now shows what each nation is up to and when it moves next.
+Civilization: rival nations win cities by the same three ways as you, grow in step with your cities, and announce their moves. New worlds start with three open doors.
+Civilization: the stage ends in one of three ways, each with its own scene: every city, a last act paid from the town fund, or a union with your allies. Each ending sends gifts on to the Voyage.
+Civilization: grand acts. Pick one from the row at the Hall: Good Word, Fat Purse, Dead Calm, Broken Gates and more, each with its own look over the city.
+Civilization: every rival city shows what kind it is at its gate and in how its ruler carries himself.
+Sieges: war vehicles and soldiers need each other. A ram that rolls in drives to the Hall's doors, and the last of a storm is fought there.
+Heroes: send one to a city for 3 days to trade, perform or guard, or have one run a route. "Help" on a nation's card sends a hero where that nation wants one.
+Second city: it has its own lessons, one at a time: run what you won, hear its neighbour, hold it. Trade routes, boats and the first flight are introduced the same way.
+Tribe: cities hire your tribe for escorts, lairs, waystations and raids. Drum posts call the tribe with redstone. As a creature you can rob or guard carts and befriend free tribes.
+Vehicles: what one climbs and crosses depends on how it is built. Build your saved vehicles at a colony.
+Space: win an empire's star by Trade, Influence or Force, with a card and scenes for each. Every empire has a headquarters: a space station or a capital city in blocks of its own.
+Space: docked ships are joined and you walk across through the hatch. Boarding has a crew that fights back. Ship fights put shields first, and escorts cover.
+Space: War or peace with the Gloam on one screen, the Crossing board for the last trip, scenes for lighting the Kiln, and a last goal: wake five of the Gloam's worlds.
+Space: colonies have a Mood and an income that needs colonists, and you can post soldiers to them. Prices are raised to match what home earns. Space goals come one for each beat.
+Space: the galaxy map has a new look, and empires' freighters fly real loads you can meet, help or rob.
+Creatures: the hatchery goes on: the work an egg hears gives the hatchling a job, and redstone and family lines. Companions read your stalk and keep out of your view. Badges for every stage.
+Screens: one thing at a time at the top of the screen. An empire's call and talks nobody asked for wait for a siege, a raid, a boss or a scene.
+Test menu: fight any apex in its own arena (U, then Bosses and raids).
+Fixed: riots show in the square, a rival city's page says Mood and Defenders, the Build box counts one kind of vehicle, Good Word and Fat Purse are seen from any gate, colonies count at their own star, titles no longer lie over the chat on a phone, and founding a town no longer stops the game for three seconds.
+Known: a city on a hill may show little or nothing before its gate.
+Not seen in the real game yet: space stations, capital cities, boarding through the hatch, the apex menu, tribe contracts, the second city's lessons, a ram at the Hall's doors, the gifts an ending sends, founding a town on a phone, how a rival city looks at its gate, and the scenes over a world for winning a star, lighting the Kiln and waking the Gloam's worlds.
