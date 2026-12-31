@@ -1,33 +1,27 @@
-primordia-0.45.0.jar
-Back up your world first. Everyone must update: 0.45.0 can't play with older versions. Worlds from 0.44.0 open in it.
-Try first: fight by sides, in the colosseum, in field battles, in small fights by the road and in hideouts. Flick the mouse to a side, hold attack to draw the blow back, and let go to strike. A white mark shows the side a blow comes from: hold Evade and flick there to stop it. Step away from a red one.
-Creatures: every creature has a new look, with cleaner, brighter colours and soft shading, on your own creatures, wild ones and apexes. Spawnlings keep their look for now.
-Creatures: mouths grow out of the head. Sails, spikes, quills and frills no longer shake, and a creature with two mouths no longer has a box over its face. Bodies by a wall or a ledge are drawn clear of it.
-Creature editor: parts have proper names, and the outline view fills the screen.
-Battles: troops fight with their own weapons, and a line turns one soldier at a time.
-Battles: friends of one town can ride into each other's battles with their own parties, and share the loot.
-Your party: it carries its own goods, apart from your inventory. Look for Personal and Party over the inventory from the Civilization stage on.
-Your party: a varied table lifts morale, and now and then your troops ask for a word on the road. Every answer has its price.
-Your town: it earns a name by its deeds, and rulers, lords and city people judge it by that.
-Your town: it can swear to serve a ruler. His wars and his peace are then its own, and he pays it.
-Your town: the Goods page shows each good over the place it is kept.
-Heroes: each cares for one thing and judges what your town does. A hired one leaves if it goes on. Hiring has its own page, and heroes for hire suit their city.
-Lords: they have families, sway and votes, and outlive the loss of their city. One who is no ruler can be won over and comes along with you.
-Lords: every lord may ride out, they choose their targets with more sense, and new worlds have far cities and castles past the ring.
-Lords: you choose what to take from a beaten lord: his money, his goods and those he held.
-Rulers: civilizations can ally and go to war for each other. A city that has had enough of its ruler rises against them.
-Cities: large ones send patrols that keep their land. Tribes left in peace grow and send more food, and raids shrink them.
-Sieges: troops lift rams and siege towers over rough ground and find a way round cliffs, and a small party climbs a ladder that stands.
-Colosseum: the sides wear colours, and nobody can stand on anything high.
-Apexes: each has a home at its lair and can be seen from afar by night. They leap with their legs, and each dies in its own way. The screen before a fight has ground of its own.
-Apexes: lair maps are painted hides of their land. Hiding from an apex no longer wins its trust.
-Ships: build them in a hangar, with four places along the top: Parts, Ship, Paint and Check. Damage shows as marks, sparks and shield ripples, not red.
-Space: a town can be in the conquest and in space at once. Only the leader places the Launch Pad, and leaving a war that way costs a tenth of the town's fund.
-Space: heroes can govern colonies, and the Trading and Leading skills count there. Planet minerals pay for a World Garden, top troops and weapon pieces at home.
-DNA: Civilization pays it for firsts: cities won, the first lord beaten and the first battle won on each kind of land.
-Together: an Atlas grows only with members who have come to Civilization, and a boss only gets more health for players who really take part.
-World: the sea is the same water from above and below, and plants bend round whoever walks through.
-Gliding: your body lies level with its wings straight out, and no longer hangs in the air by a tree.
-Fixed: leaves hanging in the air over towns, the hollow before a city's great hall, parties walking through caves, a taken city's garrison under Down! labels, flickering ship hulls, the light through a ship's door, and lamps off the middle of their rooms.
-Known: tip cards can cover the bar at the top of a small window. The dock's view of your ship can be blocked by a building close by. In the Test menu, the colosseum guide can pick a city below ground and leave you on the land above it, with no keeper.
-Not seen in the real game yet: blows by sides in a field battle, a small fight or a hideout, and your own body from behind while you draw one, friends in one battle, the hire page, ship damage, the sea from below, bending plants, apexes at their lairs, the lair maps, a controller, two players or splitscreen, and the speed on a computer with a graphics card.
+primordia-0.46.0.jar
+Back up your world first. Everyone must update: 0.46.0 can't play with older versions. Worlds from 0.45.0 open in it.
+Try first: found a town from your tribe and watch it become a city. Then open the town screen: Spice, Income, Build and Cities are the four steps of the stage.
+Civilization: it now runs on one loop. Hold spice wellsprings, earn money at every dawn, build vehicles, and win cities by Force, Influence or Trade.
+Civilization: every city has one bar for each of the three ways, and each way is open, half open or shut. The town screen and the Atlas show which, and who leads.
+Civilization: winning or losing a city has a scene of its own, with one scene for several cities at once.
+Your town: Mood, shown in pips, comes from six sources and sets what the town pays. Low Mood brings a riot in the square, high Mood a street party.
+Your town: one Defenders number in place of Security and Militia. Rival garrisons are smaller.
+Your town: levels are bought with money, and Cheer turns into money. A Works shows what it would earn before you place it.
+Your town: citizens find their own work. You give jobs only to those you know by name.
+Your town: its first six soldiers eat nothing. The rest eat food in place of pay.
+Standing: one for each civilization, in place of one for each city.
+Vehicles: they cost money as well as items, and land, sea and air each have a limit. The Workshop guides a town to its first one.
+Vehicles: a creature drives, and you choose who. Crews fly balloons and planes. Vehicles ride over rough ground and lean with it.
+Cities: win a city's own tribes with songs, goods or a raid, and they move its bars.
+First city: new things are shown one at a time, and the town walks you through its money and Mood.
+Movement: bodies walk, run and gallop with weight, skid on water, lean and climb smoothly, and leap ledges up to two blocks high. They can pounce too.
+Tribe: giant hunts, battle orders (Work, Follow, Charge, Hold), Move camp, swapping goods with rival tribes, a song match against another player, and bodies shaped for fighters and workers.
+Tribe: fights use the colosseum's moves, huts cost wood and stone, and the Larder smokes food.
+Creatures: small bodies see ahead through plants and can rear up to look. Wild species belong to their biome in new worlds. Dig up your own bones to get your things back.
+Creatures: the hatchery. The land round an egg and its warmth shape the hatchling.
+Apexes: eight new moves for the first four, and each has its own health bar.
+Phone: Primordia plays by touch from an Android phone, with a shared world.
+Known: the slide (Sneak in a sprint) does not start yet. It comes in a small update.
+Known: after a Vehicle Workshop is refused its place, its bar slot can look empty until you rejoin. The item is not lost.
+Known: the Workshop screen can stay on "builders are still clearing the pad" until you close it and open it again.
+Not seen in the real game yet: the riot in the square, a rival city's page, the news lines after a city is won, the water skid, the guided first vehicle, and the dawn line over the Hall.
