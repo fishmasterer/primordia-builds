@@ -1,5 +1,7 @@
-primordia-0.46.0.jar
-Back up your world first. Everyone must update: 0.46.0 can't play with older versions. Worlds from 0.45.0 open in it.
+primordia-0.46.1.jar
+Back up your world first. Everyone must update: 0.46.1 can't play with older versions. Worlds from 0.45.0 and 0.46.0 open in it.
+Fixed in 0.46.1: Sneak in a full sprint slides, and Jump in a slide pounces. A body rears up in time before a two-block ledge.
+Fixed in 0.46.1: a Vehicle Workshop, Town Hall, Claim Post, Launch Pad, Embassy or Uber Turret that is refused its place stays in your bar, and the Workshop screen updates when the builders have cleared the pad.
 Try first: found a town from your tribe and watch it become a city. Then open the town screen: Spice, Income, Build and Cities are the four steps of the stage.
 Civilization: it now runs on one loop. Hold spice wellsprings, earn money at every dawn, build vehicles, and win cities by Force, Influence or Trade.
 Civilization: every city has one bar for each of the three ways, and each way is open, half open or shut. The town screen and the Atlas show which, and who leads.
@@ -21,7 +23,4 @@ Creatures: small bodies see ahead through plants and can rear up to look. Wild s
 Creatures: the hatchery. The land round an egg and its warmth shape the hatchling.
 Apexes: eight new moves for the first four, and each has its own health bar.
 Phone: Primordia plays by touch from an Android phone, with a shared world.
-Known: the slide (Sneak in a sprint) does not start yet. It comes in a small update.
-Known: after a Vehicle Workshop is refused its place, its bar slot can look empty until you rejoin. The item is not lost.
-Known: the Workshop screen can stay on "builders are still clearing the pad" until you close it and open it again.
 Not seen in the real game yet: the riot in the square, a rival city's page, the news lines after a city is won, the water skid, the guided first vehicle, and the dawn line over the Hall.
