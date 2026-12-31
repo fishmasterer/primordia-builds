@@ -1,23 +1,23 @@
-primordia-0.47.0.jar
-Back up your world first. Everyone must update: 0.47.0 can't play with older versions. Worlds from 0.45.0, 0.46.0 and 0.46.1 open in it.
-Try first: win a second city and watch a rival nation answer. The Atlas now shows what each nation is up to and when it moves next.
-Civilization: rival nations win cities by the same three ways as you, grow in step with your cities, and announce their moves. New worlds start with three open doors.
-Civilization: the stage ends in one of three ways, each with its own scene: every city, a last act paid from the town fund, or a union with your allies. Each ending sends gifts on to the Voyage.
-Civilization: grand acts. Pick one from the row at the Hall: Good Word, Fat Purse, Dead Calm, Broken Gates and more, each with its own look over the city.
-Civilization: every rival city shows what kind it is at its gate and in how its ruler carries himself.
-Sieges: war vehicles and soldiers need each other. A ram that rolls in drives to the Hall's doors, and the last of a storm is fought there.
-Heroes: send one to a city for 3 days to trade, perform or guard, or have one run a route. "Help" on a nation's card sends a hero where that nation wants one.
-Second city: it has its own lessons, one at a time: run what you won, hear its neighbour, hold it. Trade routes, boats and the first flight are introduced the same way.
-Tribe: cities hire your tribe for escorts, lairs, waystations and raids. Drum posts call the tribe with redstone. As a creature you can rob or guard carts and befriend free tribes.
-Vehicles: what one climbs and crosses depends on how it is built. Build your saved vehicles at a colony.
-Space: win an empire's star by Trade, Influence or Force, with a card and scenes for each. Every empire has a headquarters: a space station or a capital city in blocks of its own.
-Space: docked ships are joined and you walk across through the hatch. Boarding has a crew that fights back. Ship fights put shields first, and escorts cover.
-Space: War or peace with the Gloam on one screen, the Crossing board for the last trip, scenes for lighting the Kiln, and a last goal: wake five of the Gloam's worlds.
-Space: colonies have a Mood and an income that needs colonists, and you can post soldiers to them. Prices are raised to match what home earns. Space goals come one for each beat.
-Space: the galaxy map has a new look, and empires' freighters fly real loads you can meet, help or rob.
-Creatures: the hatchery goes on: the work an egg hears gives the hatchling a job, and redstone and family lines. Companions read your stalk and keep out of your view. Badges for every stage.
-Screens: one thing at a time at the top of the screen. An empire's call and talks nobody asked for wait for a siege, a raid, a boss or a scene.
-Test menu: fight any apex in its own arena (U, then Bosses and raids).
-Fixed: riots show in the square, a rival city's page says Mood and Defenders, the Build box counts one kind of vehicle, Good Word and Fat Purse are seen from any gate, colonies count at their own star, titles no longer lie over the chat on a phone, and founding a town no longer stops the game for three seconds.
-Known: a city on a hill may show little or nothing before its gate.
-Not seen in the real game yet: space stations, capital cities, boarding through the hatch, the apex menu, tribe contracts, the second city's lessons, a ram at the Hall's doors, the gifts an ending sends, founding a town on a phone, how a rival city looks at its gate, and the scenes over a world for winning a star, lighting the Kiln and waking the Gloam's worlds.
+primordia-0.48.0.jar
+Back up your world first. Everyone must update: 0.48.0 can't play with older versions. Worlds from 0.45.0 to 0.47.0 open in it.
+Try first: fly to an empire's headquarters, dock (the hint shows the key), walk in through the hatch and look at its work board.
+Fixed, from play: docking at a station works the first time. No gap at the berth, the hatch is open, and one key can both dock and boost.
+Fixed, from play: flat tan and orange shapes no longer flicker behind a station while you are aboard.
+Fixed, from the shared world: the ownership list no longer grows by a rival camp's seven every time the server runs. Old extra entries are cleared when the server starts. Your companions and tribe are not touched.
+Space: win an empire's headquarters by Partnership, Union or Conquest, each with its own scene. Headquarters have commissions, an exchange, and one place only that empire has.
+Space: empires' ships live at their headquarters. They settle, raise worlds, raid and make friends by ship. Hail a freighter, a settler ship or a patrol. A patrol looks for stolen spice.
+Space: empire ships now fly low enough to follow and hail for their whole flight.
+Space: every world is good for something: eight gifts (a job done four times as fast near a colony) and eight hardships until the world is Settled.
+Space: Depots fill and mend your ships from orbit, and so does an ally that has your Embassy. Send goods from home to a colony. The Crossing board counts Depots and says why Set out now is grey.
+Space: the Gloam raid colonies near their space, with a scene. An empire that loses a star by war comes back for one raid. A newly won star pays half at first.
+Space: a colony's page is the colony itself. Its soldiers and vehicles are drawn as a line-up, and its vehicles drive to their vents and defend it. Three first-time scenes: first landing, first colony, a world coming to life.
+Space: the galaxy map marks the best spice price today. The last trip has its scene, and Corsair captains carry bounties.
+Civilization: the three endings are introduced at the sixth city. Second-city lessons only offer what a city accepts. Good Word and Fat Purse can be seen from any side of a city.
+Civilization: rivals show themselves at a gate on level ground. The Journal and the town screen use the same words as the town sheet.
+Tribe: ambush at a drum, and rivals who learn from it.
+Creatures: eighteen more apex moves and granting scenes for the other nine apexes. Old apex wins go to Trophies. Companions use the senses they have. A Nest raider may run off with an egg.
+Your records: tells of every stage, and counts companions in storage.
+Badges: the first time you log in to 0.47.0 or later you are paid DNA once for badges you had already earned in the earlier stages.
+Checked in the real game once (63 minutes, 1,003 pictures). Seen and right: city winning scenes, grand acts, the galaxy map, both Kiln scenes, hails and boarding.
+Not yet seen in the real game: the docking fix and the station flicker fix, a Depot refuelling a ship, an ally on a union's first flight, the trader station's winning scenes, a ship leaving a station, and the fixed Goldenreap and Rootcrown defeat scenes (those two were checked by drawings only).
+Known: the Test menu's "bargain" setup can refuse in some worlds. Press it again from "Start as a new player".
