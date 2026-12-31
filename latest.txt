@@ -14,7 +14,7 @@ Vehicles: they cost money as well as items, and land, sea and air each have a li
 Vehicles: a creature drives, and you choose who. Crews fly balloons and planes. Vehicles ride over rough ground and lean with it.
 Cities: win a city's own tribes with songs, goods or a raid, and they move its bars.
 First city: new things are shown one at a time, and the town walks you through its money and Mood.
-Movement: bodies walk, run and gallop with weight, skid on water, lean and climb smoothly, and leap ledges up to two blocks high. Jump in a sprint to pounce.
+Movement: bodies walk, run and gallop with weight, skid on water, lean and climb smoothly, and leap ledges up to two blocks high. They can pounce too.
 Tribe: giant hunts, battle orders (Work, Follow, Charge, Hold), Move camp, swapping goods with rival tribes, a song match against another player, and bodies shaped for fighters and workers.
 Tribe: fights use the colosseum's moves, huts cost wood and stone, and the Larder smokes food.
 Creatures: small bodies see ahead through plants and can rear up to look. Wild species belong to their biome in new worlds. Dig up your own bones to get your things back.
