@@ -1,22 +1,24 @@
-primordia-0.49.0.jar
-Back up your world first. Everyone must update: 0.49.0 can't play with older versions. Worlds from 0.45.0 to 0.48.0 open in it.
-Try first: put a pickaxe in your creature's hand, look at it from outside (F5) and mine. Then walk past a few wild herds.
-Old and new worlds: in a world you already have, every wild species stays the kind of animal it was, but it looks better: new necks, eyes, feet, arms and coats. Wild creatures with the new mouths and wings live only in worlds you start in 0.49.0 or later.
-Creatures: every kind of body has a neck of its own, from none on a toad to very long on a Longneck. You can hit a head on its neck.
-Creatures: arms, wings, fins, tail ends, feet, hides, shells, power organs and six mouths are drawn again. Each arm has an everyday stance and a raised one for a fight. Feet no longer pass through each other.
-Creatures: 30 new coat patterns, 38 in all. Plain, stripes and spots are open from the start. You learn every other one by befriending a creature that wears it. You keep any pattern you already wear.
-Creatures: animals of one species no longer look all alike: the marks and the shade differ. About one wild animal in 150 has another kind's eyes, and befriending it teaches you those eyes.
-Creatures: eight new kinds of eyes, seven new mouths, a starter face for each home body, and great, insect and dragon wings.
-Minecraft's mobs: more than 20 new parts, each learnt from its own mob, by hunting it, or by breeding or helping some of the gentle ones. Mend a hurt iron golem for its fists. Ender arms make what you hold float. No wild creature wears these.
-Your hands: tools sit right in the hand, and your creature moves to mine, chop, dig, fight, throw, eat, drink, aim and block. A creature without arms does it with its jaws.
-Changed: you need two arms to use the off hand. With one arm or none, what was in it goes to your inventory, or drops if that is full.
-Editor: a No clipping switch keeps parts from sinking into each other. It starts on. Creatures you already built are never moved.
-Space: autopilot. Pick a course and press Z, and walk about inside while the ship flies. It never lands, docks or warps.
-Space: edit your ship at the Yard of a headquarters. Headquarters have sixteen shops, people with names and jobs, envoys who take gifts, and leaders who look like leaders.
-Space: a clear field keeps you from walking off a station's edge. Choose who comes aboard from the creature box, at any ship.
-Space: with a shader pack on, space, planets, ship doors, lamps and hulls look right.
-Fixed: what a ship says on a hail fits its line.
-Fixed: when the game lagged, a screen shake could spin your whole view round.
-Checked in the real game once: every pair of arms at work, the wild species of 16 lands, herds, the new parts, boss fights, and a trader's station.
-Not yet seen in the real game: the fix for the spinning view, autopilot, editing a ship at a station, the creature box at a ship, the No clipping switch, and the scenes of winning a trader's station.
+primordia-0.50.0.jar
+Back up your world first. Everyone must update: 0.50.0 can't play with older versions. Worlds from 0.45.0 to 0.49.0 open in it.
+Try first: put armour on and look at yourself from outside (F5). Then take a lair map to an apex you have not fought yet.
+Old and new worlds: in a world you already have, your wild species stay and new ones come beside them, with the mouths and wings of 0.49.0 and with four new body shapes. In worlds you start in 0.50.0, any wild species can have the new shapes.
+Creatures: four new body shapes in the wild. Look for a tail held straight up in deserts and badlands, animals on their hind legs in jungles, arched backs on plains and savannas, and big heads on two legs in forests and taigas.
+Creatures: armour is made of pieces cut to your body, and each material has its own look. Eyes, ears, horns and claws stay free. Trims colour the rims.
+Creatures: wide legs stand under the body, and pincers hold things between their tips.
+Mob powers: press M for a power of the mob a part came from. Creeper pods burst, Ender arms trade places, blaze rods circle and burn, woolly fleece leaves a decoy, axolotl gills play dead, and the breeze coil sends shots back. Hold M to change.
+Apexes: the harder the land, the harder its apex. In far and deep lands it follows you as it winds up, rests less and hits harder, so stepping back is no longer enough. Step aside, brace or parry.
+Apexes: companions deal full damage only while you fight too: 40% once you have not harmed the apex for 8 seconds. Each can be fed back up once in a fight.
+Dunesting Tyrant: it reaches further, has a new wave of sand, and you can no longer stand inside its body. A parry or a sidestep staggers it faster.
+Screeback: it leaps to new ground twice in the fight. Go after it, or it shuts its hide and heals.
+Arenas: a curtain of gold light shows where the fight ends, and victory music plays when you win.
+Apex moves: fighting moves hit like 2 to 8 of your own blows and rest 45 seconds, not 90. In an arena they are as before.
+Nest: a Nest you break and move keeps its level. Only its owner can place it.
+Blows go through grass and wheat to an enemy behind.
+Fixed: every lair map leads to a whole lair, at least 224 blocks away unless the only one is nearer.
+Fixed: you take parts from a dead body where it lies, not at the shadow beside it.
+Fixed: a beaten apex lies still in the scene that gives its move, and nothing stands in the way of the view.
+Fixed: a lord or ruler you strike down on the road stays dead. Parties climb ledges and don't get stuck on hills.
+Test menu: King of creatures and every apex move, on a page of their own.
+Checked in the real game once: armour of every material with the enchanted glow and trims, the four new body shapes, most mob powers, blows through wheat, the Dunesting Tyrant, the Screeback, its win scene and the gold curtain.
+Not yet seen in the real game: Ender arms trading places, the decoy, moving a Nest, taking parts from a body, and lair maps. The victory music has not been heard in the game.
 Known: golem fists poke through a shield you hold.
