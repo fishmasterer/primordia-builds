@@ -1,6 +1,6 @@
 # Primordia playtest builds
 
-Playtest builds of the Primordia mod (Minecraft 1.21.1, NeoForge). This repo only holds the jars; the source code is in [primordia](https://github.com/fishmasterer/primordia).
+Playtest builds of the Primordia mod (Minecraft 1.21.1, NeoForge). The jars are in [Releases](https://github.com/fishmasterer/primordia-builds/releases) since 0.49.0, and older ones in `builds/`; the source code is in [primordia](https://github.com/fishmasterer/primordia).
 
 ## How to play (Mac)
 
