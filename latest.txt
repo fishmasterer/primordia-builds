@@ -1,23 +1,22 @@
-primordia-0.48.0.jar
-Back up your world first. Everyone must update: 0.48.0 can't play with older versions. Worlds from 0.45.0 to 0.47.0 open in it.
-Try first: fly to an empire's headquarters, dock (the hint shows the key), walk in through the hatch and look at its work board.
-Fixed, from play: docking at a station works the first time. No gap at the berth, the hatch is open, and one key can both dock and boost.
-Fixed, from play: flat tan and orange shapes no longer flicker behind a station while you are aboard.
-Fixed, from the shared world: the ownership list no longer grows by a rival camp's seven every time the server runs. Old extra entries are cleared when the server starts. Your companions and tribe are not touched.
-Space: win an empire's headquarters by Partnership, Union or Conquest, each with its own scene. Headquarters have commissions, an exchange, and one place only that empire has.
-Space: empires' ships live at their headquarters. They settle, raise worlds, raid and make friends by ship. Hail a freighter, a settler ship or a patrol. A patrol looks for stolen spice.
-Space: empire ships now fly low enough to follow and hail for their whole flight.
-Space: every world is good for something: eight gifts (a job done four times as fast near a colony) and eight hardships until the world is Settled.
-Space: Depots fill and mend your ships from orbit, and so does an ally that has your Embassy. Send goods from home to a colony. The Crossing board counts Depots and says why Set out now is grey.
-Space: the Gloam raid colonies near their space, with a scene. An empire that loses a star by war comes back for one raid. A newly won star pays half at first.
-Space: a colony's page is the colony itself. Its soldiers and vehicles are drawn as a line-up, and its vehicles drive to their vents and defend it. Three first-time scenes: first landing, first colony, a world coming to life.
-Space: the galaxy map marks the best spice price today. The last trip has its scene, and Corsair captains carry bounties.
-Civilization: the three endings are introduced at the sixth city. Second-city lessons only offer what a city accepts. Good Word and Fat Purse can be seen from any side of a city.
-Civilization: rivals show themselves at a gate on level ground. The Journal and the town screen use the same words as the town sheet.
-Tribe: ambush at a drum, and rivals who learn from it.
-Creatures: eighteen more apex moves and granting scenes for the other nine apexes. Old apex wins go to Trophies. Companions use the senses they have. A Nest raider may run off with an egg.
-Your records: tells of every stage, and counts companions in storage.
-Badges: the first time you log in to 0.47.0 or later you are paid DNA once for badges you had already earned in the earlier stages.
-Checked in the real game once (63 minutes, 1,003 pictures). Seen and right: city winning scenes, grand acts, the galaxy map, both Kiln scenes, hails and boarding.
-Not yet seen in the real game: the docking fix and the station flicker fix, a Depot refuelling a ship, an ally on a union's first flight, the trader station's winning scenes, a ship leaving a station, and the fixed Goldenreap and Rootcrown defeat scenes (those two were checked by drawings only).
-Known: the Test menu's "bargain" setup can refuse in some worlds. Press it again from "Start as a new player".
+primordia-0.49.0.jar
+Back up your world first. Everyone must update: 0.49.0 can't play with older versions. Worlds from 0.45.0 to 0.48.0 open in it.
+Try first: put a pickaxe in your creature's hand, look at it from outside (F5) and mine. Then walk past a few wild herds.
+Old and new worlds: in a world you already have, every wild species stays the kind of animal it was, but it looks better: new necks, eyes, feet, arms and coats. Wild creatures with the new mouths and wings live only in worlds you start in 0.49.0 or later.
+Creatures: every kind of body has a neck of its own, from none on a toad to very long on a Longneck. You can hit a head on its neck.
+Creatures: arms, wings, fins, tail ends, feet, hides, shells, power organs and six mouths are drawn again. Each arm has an everyday stance and a raised one for a fight. Feet no longer pass through each other.
+Creatures: 30 new coat patterns, 38 in all. Plain, stripes and spots are open from the start. You learn every other one by befriending a creature that wears it. You keep any pattern you already wear.
+Creatures: animals of one species no longer look all alike: the marks and the shade differ. About one wild animal in 150 has another kind's eyes, and befriending it teaches you those eyes.
+Creatures: eight new kinds of eyes, seven new mouths, a starter face for each home body, and great, insect and dragon wings.
+Minecraft's mobs: more than 20 new parts, each learnt from its own mob, by hunting it, or by breeding or helping some of the gentle ones. Mend a hurt iron golem for its fists. Ender arms make what you hold float. No wild creature wears these.
+Your hands: tools sit right in the hand, and your creature moves to mine, chop, dig, fight, throw, eat, drink, aim and block. A creature without arms does it with its jaws.
+Changed: you need two arms to use the off hand. With one arm or none, what was in it goes to your inventory, or drops if that is full.
+Editor: a No clipping switch keeps parts from sinking into each other. It starts on. Creatures you already built are never moved.
+Space: autopilot. Pick a course and press Z, and walk about inside while the ship flies. It never lands, docks or warps.
+Space: edit your ship at the Yard of a headquarters. Headquarters have sixteen shops, people with names and jobs, envoys who take gifts, and leaders who look like leaders.
+Space: a clear field keeps you from walking off a station's edge. Choose who comes aboard from the creature box, at any ship.
+Space: with a shader pack on, space, planets, ship doors, lamps and hulls look right.
+Fixed: what a ship says on a hail fits its line.
+Fixed: when the game lagged, a screen shake could spin your whole view round.
+Checked in the real game once: every pair of arms at work, the wild species of 16 lands, herds, the new parts, boss fights, and a trader's station.
+Not yet seen in the real game: the fix for the spinning view, autopilot, editing a ship at a station, the creature box at a ship, the No clipping switch, and the scenes of winning a trader's station.
+Known: golem fists poke through a shield you hold.
