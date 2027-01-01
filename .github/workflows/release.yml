@@ -1,0 +1,47 @@
+name: Release
+
+# Puts a version on GitHub Releases, where Play Primordia and the phone pack get it (docs/phone-pack.md in primordia).
+# tools/play/publish-build.sh there pushes a branch with the jar in parts, as a file in git may not be over 100 MiB:
+#   handover/name     primordia-<version>.jar
+#   handover/sha256   the jar's checksum
+#   handover/notes    what's new
+#   handover/part-*   the jar, in order
+# The parts never go to main: the branch is pushed again without them once the release is there.
+on:
+  push:
+    branches-ignore: [main]
+    paths: ['handover/**']
+
+permissions:
+  contents: write
+
+jobs:
+  release:
+    if: ${{ !github.event.deleted }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          fetch-depth: 1
+          sparse-checkout: handover
+
+      - name: Put the jar together and check it
+        run: |
+          [ -s handover/name ] || { echo "Nothing handed over."; exit 0; }
+          name=$(cat handover/name)
+          [[ "$name" =~ ^primordia-[0-9]+\.[0-9]+\.[0-9]+\.jar$ ]] || { echo "Unexpected name: $name"; exit 1; }
+          cat handover/part-* > "$name"
+          echo "$(cat handover/sha256)  $name" | sha256sum -c -
+          unzip -tq "$name"
+          version=${name#primordia-}
+          echo "NAME=$name" >> "$GITHUB_ENV"
+          echo "VERSION=${version%.jar}" >> "$GITHUB_ENV"
+
+      - name: Release it
+        if: env.NAME
+        env:
+          GH_TOKEN: ${{ github.token }}
+        # A version that is out is never changed: this fails if it has a release already.
+        run: |
+          gh release create "v$VERSION" "$NAME" --repo "$GITHUB_REPOSITORY" --target main --title "Primordia $VERSION" --notes-file handover/notes
